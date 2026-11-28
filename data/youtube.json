@@ -1,8 +1,9 @@
 {
- "updatedAt": 1795852017509,
+ "updatedAt": 1795896042834,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"f5o3dgk_1HE","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 14일 | 나 안 취했는... 했는.. 아닌데? ( 스텔마크 )","pub":1795856437000,"liveStart":null,"liveEnd":null,"dur":27887,"titleDate":"2026-11-14","chapters":[[0,"시작"],[17846,"토레바"]]},
     {"id":"kwrYs8Fl4Wk","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 13일 | 기특한 감자 ( 발로란트, 롤 )","pub":1795770039000,"liveStart":null,"liveEnd":null,"dur":31294,"titleDate":"2026-11-13","chapters":[[0,"시작"],[2083,"발로란트"],[12163,"롤"]]},
     {"id":"DYc3bSNt980","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 12일 | 왜 이러는 걸까요... ( 스텔서버 )","pub":1795424711000,"liveStart":null,"liveEnd":null,"dur":40533,"titleDate":"2026-11-12","chapters":[]},
     {"id":"daMstNFQrbM","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 10일 | 버팔로가 원래 나나요? ( 스텔서버 )","pub":1795254768000,"liveStart":null,"liveEnd":null,"dur":25705,"titleDate":"2026-11-10","chapters":[]},
@@ -7159,6 +7160,7 @@
   "@nana_replay": {
    "videos": [
     {"id":"WDfvSNQUuiw","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/24 ] 처음보는 녀석에게서 느껴지는 내 친구의 향기 [마법소녀의 마법재판 (마마재) #1] | 나나 다시보기","pub":1795851663000,"liveStart":null,"liveEnd":null,"dur":30585,"titleDate":"2026-11-24","chapters":[]},
+    {"id":"reZMQFThx6Y","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/25 ] 기특 봄바나나 (w. 유니, 토아) [봄바나나 / 더빙겜 찍먹] | 나나 다시보기","pub":1795633215000,"liveStart":null,"liveEnd":null,"dur":20261,"titleDate":"2026-11-25","chapters":[]},
     {"id":"Wp0d0yv9oec","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/23 ] 전생했더니 김밥천국 아줌마가 된 건에 대하여 [김밥천국 시뮬레이터 / 후열 스텔마크 조금] | 나나 다시보기","pub":1795467637000,"liveStart":null,"liveEnd":null,"dur":28417,"titleDate":"2026-11-23","chapters":[]},
     {"id":"3EpqSEk5Pnw","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/21 ] 아니까 마냥 감동할 수가 없네 즈엔자앙 ㄱ- [용과 같이 0 #4 (완)] | 나나 다시보기","pub":1795294819000,"liveStart":null,"liveEnd":null,"dur":30648,"titleDate":"2026-11-21","chapters":[]},
     {"id":"lZSYRU_8T0I","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/20 ] 마지마 : 우뿌ㄹㄹㄹ리리릐리ㅣㅣㅣ하~!!! [용과 같이 0 #3] | 나나 다시보기","pub":1795192279000,"liveStart":null,"liveEnd":null,"dur":27121,"titleDate":"2026-11-20","chapters":[]},
@@ -7793,6 +7795,7 @@
   },
   "@rikoreplay": {
    "videos": [
+    {"id":"0W3JsXpvkF0","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"탑은 자신감이긴한데.. [리그 오브 레전드 (w. 린, 부키, 토아, 메리)] [2026.11.27]","pub":1795862417000,"liveStart":null,"liveEnd":null,"dur":25755,"titleDate":"2026-11-27","chapters":[[0,"용사 등장!"],[3978,"리그 오브 레전드 (w. 린, 부키, 토아, 메리)"],[22491,"리그 오브 레전드"],[23851,"토크"]]},
     {"id":"WMk6YI_Eb0Y","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"신청만 하면 OK! 지금 바로 가입신청! [스텔라이브 마인크래프트 서버] [2026.11.25]","pub":1795734989000,"liveStart":null,"liveEnd":null,"dur":17798,"titleDate":"2026-11-25","chapters":[[0,"용사 등장!"],[224,"스텔라이브 마인크래프트 서버"],[17599,"토크"]]},
     {"id":"fn8UbLT4BMM","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"둘이 같이 살면 거덜나요 [명일방주 : 엔드필드] [2026.11.25]","pub":1795685948000,"liveStart":null,"liveEnd":null,"dur":7312,"titleDate":"2026-11-25","chapters":[[0,"용사 등장!"],[199,"명일방주 : 엔드필드 [광고]"]]},
     {"id":"38f-B11U2AA","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"본업행동 한 번 해볼까? [ForgeTax / 리그 오브 레전드] [2026.11.24]","pub":1795598632000,"liveStart":null,"liveEnd":null,"dur":19973,"titleDate":"2026-11-24","chapters":[[0,"용사 등장!"],[1434,"ForgeTax"],[11606,"리그 오브 레전드"],[19783,"토크"]]},
