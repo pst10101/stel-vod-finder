@@ -1,10 +1,10 @@
 {
- "updatedAt": 1795984224707,
+ "updatedAt": 1796026784486,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
-    {"no":16428596,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"","pub":1795965117376,"open":null,"dur":33423},
+    {"no":16428596,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"","pub":1795965117376,"open":null,"dur":33421},
     {"no":16375010,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"","pub":1795711478016,"open":null,"dur":24780},
     {"no":16316823,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"종합 게임","pub":1795364581805,"open":null,"dur":19635},
     {"no":16308410,"title":"2026 치지직컵 같이보자! ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1795338459013,"open":null,"dur":6387},
@@ -2593,6 +2593,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16436335,"title":"시로 근황","type":"REPLAY","cat":"talk","pub":1796022913499,"open":null,"dur":1629},
     {"no":16388719,"title":"안녕하세요","type":"REPLAY","cat":"talk","pub":1795777427587,"open":null,"dur":2461},
     {"no":16327656,"title":"호로로롤ㄹ","type":"REPLAY","cat":"talk","pub":1795441579114,"open":null,"dur":21501},
     {"no":16297712,"title":"도박장 오픈했다고요","type":"REPLAY","cat":"마인크래프트","pub":1795273969939,"open":null,"dur":27725},
@@ -7466,7 +7467,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
-    {"no":16431932,"title":"포지택스 + 스텔마꾸꾸","type":"REPLAY","cat":"포지택스","pub":1795975986517,"open":null,"dur":38161},
+    {"no":16431932,"title":"포지택스 + 스텔마꾸꾸","type":"REPLAY","cat":"포지택스","pub":1795975986517,"open":null,"dur":38160},
     {"no":16417179,"title":"앙빅 + 노래 쪼꼼","type":"REPLAY","cat":"talk","pub":1795901281963,"open":null,"dur":37307},
     {"no":16399199,"title":"롤 5인큐 !!!! + 스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1795812261468,"open":null,"dur":31907},
     {"no":16382227,"title":"벅샷 룰렛 + 스텔마꾸끄 엔더시티를 가부쟈","type":"REPLAY","cat":"마인크래프트","pub":1795765514506,"open":null,"dur":39994},
@@ -7504,7 +7505,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
-    {"no":16432665,"title":"랑이랑이","type":"REPLAY","cat":"마인크래프트","pub":1795978067208,"open":null,"dur":40652},
+    {"no":16432665,"title":"랑이랑이","type":"REPLAY","cat":"마인크래프트","pub":1795978067208,"open":null,"dur":40651},
     {"no":16409859,"title":"아까 봤지만 또 보고싶어.","type":"REPLAY","cat":"마인크래프트","pub":1795877343178,"open":null,"dur":8496},
     {"no":16404349,"title":"호랑호랑호랑이","type":"REPLAY","cat":"마인크래프트","pub":1795855744584,"open":null,"dur":12775},
     {"no":16380980,"title":"운뚱땡이 호랑이","type":"REPLAY","cat":"마인크래프트","pub":1795714360001,"open":null,"dur":35270},
@@ -7545,6 +7546,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16434057,"title":"빠르게빠르게움직여빠르게빠르게","type":"REPLAY","cat":"마인크래프트","pub":1795992326630,"open":null,"dur":37916},
     {"no":16417055,"title":"요리입니다.","type":"REPLAY","cat":"엄마 몰래 야식 먹기","pub":1795900236491,"open":null,"dur":34062},
     {"no":16397623,"title":"금요리 하요링!!!","type":"REPLAY","cat":"종합 게임","pub":1795802542018,"open":null,"dur":21309},
     {"no":16381832,"title":"히요리입니다. 안녕하세요.","type":"REPLAY","cat":"마인크래프트","pub":1795716928623,"open":null,"dur":21805},
