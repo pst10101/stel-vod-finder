@@ -1,8 +1,9 @@
 {
- "updatedAt": 1796282180932,
+ "updatedAt": 1796370980516,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"N5GyAAf8Sfo","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 19일 | 살려주세요!!! ( 마작, 발로란트 내전 )","pub":1796296375000,"liveStart":null,"liveEnd":null,"dur":45982,"titleDate":"2026-11-19","chapters":[[0,"시작"],[1260,"마작"],[7560,"발로란트"]]},
     {"id":"mOi_jv4YCj4","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 16일 | 많이 변했네??? ( W.리코, 이춘향, 김블루, 후추, 꽃핀 / 발로란트, 갓필드 )","pub":1796115866000,"liveStart":null,"liveEnd":null,"dur":32962,"titleDate":"2026-11-16","chapters":[[0,"시작"],[6360,"발로란트"],[28380,"갓필드"]]},
     {"id":"h_fwgOvZyjc","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 16일 | 많이 변했네??? ( W.리코, 이춘향, 김블루, 후추, 꽃핀 / 발로란트, 갓필드 )","pub":1796029219000,"liveStart":null,"liveEnd":null,"dur":33053,"titleDate":"2026-11-16","chapters":[[0,"시작"],[6540,"발로란트"],[28440,"갓필드"]]},
     {"id":"f5o3dgk_1HE","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 14일 | 나 안 취했는... 했는.. 아닌데? ( 스텔마크 )","pub":1795856437000,"liveStart":null,"liveEnd":null,"dur":27887,"titleDate":"2026-11-14","chapters":[[0,"시작"],[17846,"토레바"]]},
@@ -1551,6 +1552,10 @@
   },
   "@Yunireplay": {
    "videos": [
+    {"id":"WWQg-wu9Kf8","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"포트나이트 + 공겜(고시원) + 스텔마크 [2026.12.02]","pub":1796288130000,"liveStart":null,"liveEnd":null,"dur":29881,"titleDate":"2026-12-02","chapters":[]},
+    {"id":"1fnvcqVPvZs","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"공겜(Metro Anomaly) + 동방홍마향 + 오버워치 [2026.11.30]","pub":1796287828000,"liveStart":null,"liveEnd":null,"dur":25962,"titleDate":"2026-11-30","chapters":[]},
+    {"id":"A4VQBW5fqT4","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"야식 월드컵 + 유니 모닝 + 스텔 마크 [2026.11.29]","pub":1796287508000,"liveStart":null,"liveEnd":null,"dur":37858,"titleDate":"2026-11-29","chapters":[]},
+    {"id":"AVOgt_bZ-RU","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"저챗 + 스텔마크 + 호랑이 들어와요2 MV 공개 [2026.11.27]","pub":1796287394000,"liveStart":null,"liveEnd":null,"dur":7481,"titleDate":"2026-11-27","chapters":[]},
     {"id":"_IUGDRVTTq4","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"Drawaoke + 스텔 마크 [2026.11.23]","pub":1795651204000,"liveStart":null,"liveEnd":null,"dur":37784,"titleDate":"2026-11-23","chapters":[]},
     {"id":"PEX99tFGG90","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"게임 추천 받기 + 스텔 마크 [2026.11.21]","pub":1795511120000,"liveStart":null,"liveEnd":null,"dur":19101,"titleDate":"2026-11-21","chapters":[]},
     {"id":"_Ogir3aVoZg","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"카페탐방 + 스텔 마크 [2026.11.20]","pub":1795254001000,"liveStart":null,"liveEnd":null,"dur":28157,"titleDate":"2026-11-20","chapters":[]},
@@ -2112,6 +2117,7 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"hC0Wmv5gZBY","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"포지텍스 261129","pub":1796286305000,"liveStart":null,"liveEnd":null,"dur":12130,"titleDate":"2026-11-29","chapters":[[0,"시작"],[67,"등장"],[730,"카페 탐방"],[2165,"에이징커브"],[3348,"포지텍스 플레이"]]},
     {"id":"FaRSoqQWqgs","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아, 더브 나이트 라이브 전 저챗 261128","pub":1796266764000,"liveStart":null,"liveEnd":null,"dur":13370,"titleDate":"2026-11-28","chapters":[[0,"시작"],[241,"등장"],[3252,"아주르 프로밀리아 플레이"],[12535,"더브 나이트 라이브 플레이"]]},
     {"id":"lr_yMtpScOk","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아 261127","pub":1796043430000,"liveStart":null,"liveEnd":null,"dur":17406,"titleDate":"2026-11-27","chapters":[[0,"시작"],[278,"등장"],[1550,"아주르 프로밀리아 플레이"]]},
     {"id":"T1tCespNspc","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아 261126","pub":1795759698000,"liveStart":null,"liveEnd":null,"dur":23950,"titleDate":"2026-11-26","chapters":[[0,"시작"],[341,"등장"],[2080,"아주르 프로밀리아 플레이"]]},
@@ -2406,6 +2412,7 @@
   },
   "@hinareplay": {
    "videos": [
+    {"id":"m6ZF-4XooYI","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"시라유키 히나( @Shirayukihina_ ) 님이 당신을 팔로우했습니다 [26. 12.1]","pub":1796344967000,"liveStart":null,"liveEnd":null,"dur":22623,"titleDate":"2026-12-01","chapters":[]},
     {"id":"WtglowZNrok","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"아주르 프로밀리아 해보기 & 마쿠 짧게 [26. 11.29]","pub":1796056284000,"liveStart":null,"liveEnd":null,"dur":20203,"titleDate":"2026-11-29","chapters":[]},
     {"id":"k9HRyse4Rbk","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"운고비 누나야... [26. 11.28]","pub":1795965299000,"liveStart":null,"liveEnd":null,"dur":17330,"titleDate":"2026-11-28","chapters":[]},
     {"id":"ZfCnHTlDZ0w","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"나여 [26. 11.25]","pub":1795768491000,"liveStart":null,"liveEnd":null,"dur":18044,"titleDate":"2026-11-25","chapters":[]},
@@ -4874,6 +4881,7 @@
   },
   "@tabireplay": {
    "videos": [
+    {"id":"GZtJvEmaC2s","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.02] 유니버스 더빙게임 합방 전 저챗","pub":1796349359000,"liveStart":null,"liveEnd":null,"dur":7959,"titleDate":"2026-12-02","chapters":[[0,"Loading"],[253,"Just Chatting"],[6892,"방종"]]},
     {"id":"iXWM3BVe5ds","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.01] 새벽 기습 잔잔마끼","pub":1796256039000,"liveStart":null,"liveEnd":null,"dur":10055,"titleDate":"2026-12-01","chapters":[[0,"Loading"],[310,"Just Chatting"],[3142,"스텔마크"],[10002,"방종"]]},
     {"id":"8GOZHOwcefU","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.11.29] 녹음하고 와서 스텔마끼","pub":1796250759000,"liveStart":null,"liveEnd":null,"dur":16108,"titleDate":"2026-11-29","chapters":[[0,"Loading"],[271,"Just Chatting"],[1488,"스텔마크"],[16039,"방종"]]},
     {"id":"upUJugG8UIQ","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.11.28] 슈레드 어 빌리언 + 스텔마끼 건축","pub":1796250737000,"liveStart":null,"liveEnd":null,"dur":35535,"titleDate":"2026-11-28","chapters":[[0,"Loading"],[242,"Just Chatting"],[4793,"슈레드 어 빌리언"],[14097,"Just Chatting"],[18272,"슈레드 어 빌리언"],[24046,"스텔마크"],[35459,"방종"]]},
@@ -6581,6 +6589,9 @@
   },
   "@rinreplay": {
    "videos": [
+    {"id":"FnypL_FiEZM","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/01 | 공포진단게임 + 스텔마크 ] - 린 다시보기","pub":1796295832000,"liveStart":null,"liveEnd":null,"dur":16630,"titleDate":"2026-12-01","chapters":[]},
+    {"id":"pWxB2CmCOyE","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/11/30 | 스텔마크 ] - 린 다시보기","pub":1796292933000,"liveStart":null,"liveEnd":null,"dur":12075,"titleDate":"2026-11-30","chapters":[]},
+    {"id":"mysVneWFanw","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/11/29 | 스텔마크 ] - 린 다시보기","pub":1796283007000,"liveStart":null,"liveEnd":null,"dur":14975,"titleDate":"2026-11-29","chapters":[]},
     {"id":"9514ru52S80","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/11/28 | 신의상 공개 ] - 린 다시보기","pub":1796269477000,"liveStart":null,"liveEnd":null,"dur":3225,"titleDate":"2026-11-28","chapters":[]},
     {"id":"p9299KVkFjM","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/11/27 | 증칼 + 협곡 (W. 부키, 리코, 토아, 메리) ] - 린 다시보기","pub":1795831214000,"liveStart":null,"liveEnd":null,"dur":19598,"titleDate":"2026-11-27","chapters":[]},
     {"id":"eWAeFP6qaSE","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/11/26 | 스텔마크 ] - 린 다시보기","pub":1795820429000,"liveStart":null,"liveEnd":null,"dur":13325,"titleDate":"2026-11-26","chapters":[]},
@@ -7178,6 +7189,7 @@
   },
   "@nana_replay": {
    "videos": [
+    {"id":"RCZQGnx7S_I","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/3 ] 아무래도 내가 마녀인듯? ㅇㅇ [마법소녀의 마녀재판 #4~5] | 나나 다시보기","pub":1796315862000,"liveStart":null,"liveEnd":null,"dur":29056,"titleDate":"2026-12-03","chapters":[]},
     {"id":"1FsIXY0SOPU","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/2 ] 아 아니마 귀엽다. [넥서스 아니마 베타 테스트 / 이터널 리턴] | 나나 다시보기","pub":1796223628000,"liveStart":null,"liveEnd":null,"dur":14654,"titleDate":"2026-12-02","chapters":[]},
     {"id":"5qesz4svROY","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/30 ] 이왜진 [마법소녀의 마녀재판 #3] | 나나 다시보기","pub":1796058011000,"liveStart":null,"liveEnd":null,"dur":21564,"titleDate":"2026-11-30","chapters":[]},
     {"id":"rFJkxPsWi8k","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/29 ] 반박안받습니다 신사의 뭐시기 [마법소녀의 마녀재판 #2] | 나나 다시보기","pub":1795966139000,"liveStart":null,"liveEnd":null,"dur":19810,"titleDate":"2026-11-29","chapters":[]},
@@ -7817,6 +7829,7 @@
   },
   "@rikoreplay": {
    "videos": [
+    {"id":"K_HH2JLlcIo","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"스텔 마크서버에 나타난 빛 [스텔라이브 마크서버] [2026.12.02]","pub":1796339817000,"liveStart":null,"liveEnd":null,"dur":12787,"titleDate":"2026-12-02","chapters":[[0,"용사 등장!"],[2532,"스텔라이브 마인크래프트 서버"],[12663,"토크"]]},
     {"id":"A7Hyp7s_8KQ","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"기특한 도둑이 되는 것을 허락해 주세요 [스텔라이브 마크 서버] [2026.11.30]","pub":1796113315000,"liveStart":null,"liveEnd":null,"dur":10989,"titleDate":"2026-11-30","chapters":[[0,"용사 등장!"],[4069,"스텔라이브 마인크래프트 서버"],[10609,"토크"]]},
     {"id":"apkz2fzWHmE","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"콘서트 열 돈 모을게요 [Shred a Bilion/스텔 마크 서버] [2026.11.29]","pub":1796035530000,"liveStart":null,"liveEnd":null,"dur":32107,"titleDate":"2026-11-29","chapters":[[0,"용사 등장!"],[5142,"Shred a Bilion"],[18925,"스텔라이브 마인크래프트 서버"],[31855,"토크"]]},
     {"id":"J1FKIg0O9-w","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"나만 당할 수 없으니 일단 추천 누를게요 [Haishin / 스텔 마크 서버] [2026.11.28]","pub":1795996617000,"liveStart":null,"liveEnd":null,"dur":9242,"titleDate":"2026-11-28","chapters":[[0,"용사 등장!"],[2916,"Haishin (심리?공포 게임)"],[6964,"게임 리뷰"],[7353,"스텔라이브 마인크래프트 서버"],[9080,"토크"]]},
@@ -8514,6 +8527,7 @@
   },
   "@rangreplay": {
    "videos": [
+    {"id":"Bv21szY5lPg","ch":"UCc1rcuA00rW1S-SMOWgjl8Q","m":"rang","title":"[2026.10.30] 도란도란 호치랑 대화하기 [저스트 채팅] - 랑 다시보기","pub":1796298071000,"liveStart":null,"liveEnd":null,"dur":7424,"titleDate":"2026-10-30","chapters":[]},
     {"id":"VN331_9IQpc","ch":"UCc1rcuA00rW1S-SMOWgjl8Q","m":"rang","title":"[2026.10.29] 수상할 정도로 의자를 좋아하는 호랑이의 포탈 [포탈1] - 랑 다시보기","pub":1796202034000,"liveStart":null,"liveEnd":null,"dur":21658,"titleDate":"2026-10-29","chapters":[]},
     {"id":"Np9wVMA7bf0","ch":"UCc1rcuA00rW1S-SMOWgjl8Q","m":"rang","title":"[2026.10.28] 점프왕이 된 호랑이. [점프킹] - 랑 다시보기","pub":1795359460000,"liveStart":null,"liveEnd":null,"dur":36002,"titleDate":"2026-10-28","chapters":[]},
     {"id":"aL8_CHwikLU","ch":"UCc1rcuA00rW1S-SMOWgjl8Q","m":"rang","title":"[2026.10.27] 점프왕이 될래요! [점프킹 2부 이어서] - 랑 다시보기","pub":1795359426000,"liveStart":null,"liveEnd":null,"dur":13627,"titleDate":"2026-10-27","chapters":[]},

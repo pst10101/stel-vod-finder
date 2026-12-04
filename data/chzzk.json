@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796282172884,
+ "updatedAt": 1796370972854,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -769,6 +769,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16489498,"title":"진짜 공포겜 오늘만임니다 하 ,,,","type":"REPLAY","cat":"talk","pub":1796306142443,"open":null,"dur":17309},
     {"no":16474596,"title":"하 공포겜 다 하게 만들어넣고 다 끝나고나서 그정돈가? 이럴거면 시키지말던가해","type":"REPLAY","cat":"마인크래프트","pub":1796223032284,"open":null,"dur":29875},
     {"no":16445441,"title":"오랜만에 옵 !!","type":"REPLAY","cat":"talk","pub":1796055636904,"open":null,"dur":25956},
     {"no":16420890,"title":"유니 모 ? 닝 ?","type":"REPLAY","cat":"마인크래프트","pub":1795938505719,"open":null,"dur":37853},
@@ -1455,6 +1456,8 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16493687,"title":"테라리아 2일차","type":"REPLAY","cat":"talk","pub":1796314603821,"open":null,"dur":16295},
+    {"no":16486960,"title":"테라리아 2일차 알아보기!","type":"REPLAY","cat":"talk","pub":1796297836435,"open":null,"dur":5595},
     {"no":16476000,"title":"테라리아란 무엇인가","type":"REPLAY","cat":"talk","pub":1796225286523,"open":null,"dur":19474},
     {"no":16467263,"title":"골골 용가리","type":"REPLAY","cat":"아주르 프로밀리아","pub":1796192727808,"open":null,"dur":7863},
     {"no":16427294,"title":"강화해용","type":"REPLAY","cat":"talk","pub":1795962250517,"open":null,"dur":15399},
@@ -1784,6 +1787,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16488460,"title":"숨겨왓던 나의 모습","type":"REPLAY","cat":"talk","pub":1796303903502,"open":null,"dur":12814},
     {"no":16477854,"title":"스텔라이브의 장산범입니다 (유니버스 더빙 게임 합방!!!)","type":"REPLAY","cat":"talk","pub":1796229599891,"open":null,"dur":25303},
     {"no":16461217,"title":"시라유키 히나(\n@Shirayukihina_\n) 님이 당신을 팔로우했습니다","type":"REPLAY","cat":"talk","pub":1796142342842,"open":null,"dur":21939},
     {"no":16453299,"title":"12월이되었습니다해둥이는히나방에와서절을하십시오","type":"REPLAY","cat":"talk","pub":1796119985462,"open":null,"dur":1255},
@@ -2601,6 +2605,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16487737,"title":"냥","type":"REPLAY","cat":"talk","pub":1796301187378,"open":null,"dur":18733},
     {"no":16476509,"title":"유니버스 모여 더빙게임","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796226558238,"open":null,"dur":28821},
     {"no":16456839,"title":"우나야하!!!!!!!!!!!!!!!","type":"REPLAY","cat":"마인크래프트","pub":1796133497073,"open":null,"dur":25198},
     {"no":16436335,"title":"시로 근황","type":"REPLAY","cat":"talk","pub":1796022913499,"open":null,"dur":1629},
@@ -4113,6 +4118,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16488505,"title":"겜추게보깅","type":"REPLAY","cat":"talk","pub":1796303474716,"open":null,"dur":22407},
     {"no":16476890,"title":"이예이","type":"REPLAY","cat":"talk","pub":1796227256562,"open":null,"dur":31969},
     {"no":16448901,"title":"방송 제목을 입력해주세요.","type":"REPLAY","cat":"마인크래프트","pub":1796075552940,"open":null,"dur":10253},
     {"no":16430341,"title":"뀨?","type":"REPLAY","cat":"마인크래프트","pub":1795969193311,"open":null,"dur":19766},
@@ -6217,6 +6223,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16491744,"title":"왔구나... 오늘이... 4~5챕","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796310896843,"open":null,"dur":29052},
     {"no":16471480,"title":"섬 쨰끔","type":"REPLAY","cat":"이터널 리턴","pub":1796215399718,"open":null,"dur":14649},
     {"no":16441090,"title":"3챕터 두가자~","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796045816315,"open":null,"dur":21559},
     {"no":16425416,"title":"2챕터 하는중~","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1795957221124,"open":null,"dur":19805},
@@ -6826,6 +6833,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16490703,"title":"JUST 놀 기 놀 기 권 법","type":"REPLAY","cat":"talk","pub":1796308763172,"open":null,"dur":21907},
     {"no":16476454,"title":"한쪽 귀를 닫았어","type":"REPLAY","cat":"마인크래프트","pub":1796226253888,"open":null,"dur":18402},
     {"no":16443946,"title":"2부 스테루마쿠우우우쿠쿠쿠","type":"REPLAY","cat":"마인크래프트","pub":1796052189882,"open":null,"dur":27824},
     {"no":16429975,"title":"2부 스텔 마크서버에 종결 소유자","type":"REPLAY","cat":"마인크래프트","pub":1795968624752,"open":null,"dur":32392},
@@ -7489,7 +7497,8 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
-    {"no":16475973,"title":"스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1796225236882,"open":null,"dur":31811},
+    {"no":16488469,"title":"민초 먹어보기 + 스껄 !!!!!!","type":"REPLAY","cat":"스컬: 더 히어로 슬레이어","pub":1796303784846,"open":null,"dur":23587},
+    {"no":16475973,"title":"공포진단 + 스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1796225236882,"open":null,"dur":31811},
     {"no":16441573,"title":"사과게임 시참 + 앙빅 4성 달리기 + 노래쪼꼼","type":"REPLAY","cat":"마인크래프트","pub":1796047028906,"open":null,"dur":21358},
     {"no":16431932,"title":"포지택스 + 스텔마꾸꾸","type":"REPLAY","cat":"포지택스","pub":1795975986517,"open":null,"dur":38160},
     {"no":16417179,"title":"앙빅 + 노래 쪼꼼","type":"REPLAY","cat":"talk","pub":1795901281963,"open":null,"dur":37307},
@@ -7572,6 +7581,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16497438,"title":"🔴하나요 히...님의 라이브 시작","type":"REPLAY","cat":"마인크래프트","pub":1796332376814,"open":null,"dur":30795},
     {"no":16448940,"title":"덕질하는삼겹살님의 라이브 방송?","type":"REPLAY","cat":"종합 게임","pub":1796077096352,"open":null,"dur":34275},
     {"no":16434057,"title":"빠르게빠르게움직여빠르게빠르게","type":"REPLAY","cat":"마인크래프트","pub":1795992326630,"open":null,"dur":37916},
     {"no":16417055,"title":"요리입니다.","type":"REPLAY","cat":"엄마 몰래 야식 먹기","pub":1795900236491,"open":null,"dur":34062},
