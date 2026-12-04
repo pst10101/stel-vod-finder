@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796370980516,
+ "updatedAt": 1796417408654,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2412,6 +2412,7 @@
   },
   "@hinareplay": {
    "videos": [
+    {"id":"s2rT0Hcn21I","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"스텔라이브의 장산범입니다(유니버스 더빙 합방날) [26. 12.2]","pub":1796409048000,"liveStart":null,"liveEnd":null,"dur":6520,"titleDate":"2026-12-02","chapters":[]},
     {"id":"m6ZF-4XooYI","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"시라유키 히나( @Shirayukihina_ ) 님이 당신을 팔로우했습니다 [26. 12.1]","pub":1796344967000,"liveStart":null,"liveEnd":null,"dur":22623,"titleDate":"2026-12-01","chapters":[]},
     {"id":"WtglowZNrok","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"아주르 프로밀리아 해보기 & 마쿠 짧게 [26. 11.29]","pub":1796056284000,"liveStart":null,"liveEnd":null,"dur":20203,"titleDate":"2026-11-29","chapters":[]},
     {"id":"k9HRyse4Rbk","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"운고비 누나야... [26. 11.28]","pub":1795965299000,"liveStart":null,"liveEnd":null,"dur":17330,"titleDate":"2026-11-28","chapters":[]},
@@ -3445,6 +3446,9 @@
   },
   "@mashiroreplay": {
    "videos": [
+    {"id":"_jvGncsRN58","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 04 노래 / 잡초뽑끼 / 로블록스 .마크","pub":1796400138000,"liveStart":null,"liveEnd":null,"dur":22777,"titleDate":"2026-12-04","chapters":[]},
+    {"id":"oHR6QAxixP8","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 11 08 버튜버키우기 /마크","pub":1796399429000,"liveStart":null,"liveEnd":null,"dur":27220,"titleDate":"2026-11-08","chapters":[]},
+    {"id":"-0n47HN9bxA","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 11 02 소세지게임","pub":1796398759000,"liveStart":null,"liveEnd":null,"dur":20275,"titleDate":"2026-11-02","chapters":[]},
     {"id":"n0DBOmVlUAU","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 11 10 저는 감자입니다","pub":1794323868000,"liveStart":null,"liveEnd":null,"dur":19864,"titleDate":"2026-11-10","chapters":[]},
     {"id":"p0mvyky1OBo","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 11 06 스텔마크","pub":1793979827000,"liveStart":null,"liveEnd":null,"dur":17327,"titleDate":"2026-11-06","chapters":[]},
     {"id":"FGq4hi_duLk","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 11 04 발헤임 합뱡","pub":1793806085000,"liveStart":null,"liveEnd":null,"dur":26080,"titleDate":"2026-11-04","chapters":[]},
@@ -7189,6 +7193,7 @@
   },
   "@nana_replay": {
    "videos": [
+    {"id":"FIzda0_QM9U","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/4 ] 와 얘 돌아버리겠네 진짜 [마법소녀의 마녀재판 #6] | 나나 다시보기","pub":1796401764000,"liveStart":null,"liveEnd":null,"dur":23721,"titleDate":"2026-12-04","chapters":[]},
     {"id":"RCZQGnx7S_I","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/3 ] 아무래도 내가 마녀인듯? ㅇㅇ [마법소녀의 마녀재판 #4~5] | 나나 다시보기","pub":1796315862000,"liveStart":null,"liveEnd":null,"dur":29056,"titleDate":"2026-12-03","chapters":[]},
     {"id":"1FsIXY0SOPU","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/2 ] 아 아니마 귀엽다. [넥서스 아니마 베타 테스트 / 이터널 리턴] | 나나 다시보기","pub":1796223628000,"liveStart":null,"liveEnd":null,"dur":14654,"titleDate":"2026-12-02","chapters":[]},
     {"id":"5qesz4svROY","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/11/30 ] 이왜진 [마법소녀의 마녀재판 #3] | 나나 다시보기","pub":1796058011000,"liveStart":null,"liveEnd":null,"dur":21564,"titleDate":"2026-11-30","chapters":[]},
