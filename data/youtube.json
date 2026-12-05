@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796417408654,
+ "updatedAt": 1796456646463,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2117,6 +2117,7 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"RrzHjNOhS6s","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"테라리아 261202","pub":1796432418000,"liveStart":null,"liveEnd":null,"dur":19478,"titleDate":"2026-12-02","chapters":[[0,"시작"],[124,"등장"],[3415,"테라리아 플레이"]]},
     {"id":"hC0Wmv5gZBY","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"포지텍스 261129","pub":1796286305000,"liveStart":null,"liveEnd":null,"dur":12130,"titleDate":"2026-11-29","chapters":[[0,"시작"],[67,"등장"],[730,"카페 탐방"],[2165,"에이징커브"],[3348,"포지텍스 플레이"]]},
     {"id":"FaRSoqQWqgs","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아, 더브 나이트 라이브 전 저챗 261128","pub":1796266764000,"liveStart":null,"liveEnd":null,"dur":13370,"titleDate":"2026-11-28","chapters":[[0,"시작"],[241,"등장"],[3252,"아주르 프로밀리아 플레이"],[12535,"더브 나이트 라이브 플레이"]]},
     {"id":"lr_yMtpScOk","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아 261127","pub":1796043430000,"liveStart":null,"liveEnd":null,"dur":17406,"titleDate":"2026-11-27","chapters":[[0,"시작"],[278,"등장"],[1550,"아주르 프로밀리아 플레이"]]},
@@ -4066,6 +4067,8 @@
   },
   "@lizereplay": {
    "videos": [
+    {"id":"t4WJ9QhWQpY","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"내 무서움을 체크해서 공포게임을 만들어준다고라?!🩸 [공응연식 공포 진단 + 마크 스텔 서버 | 2026.12.04]","pub":1796453032000,"liveStart":null,"liveEnd":null,"dur":24001,"titleDate":"2026-12-04","chapters":[[0,"본녀 강림"],[306,"공응연식 공포 진단"],[6323,"중간 저챗"],[8719,"마크 스텔 서버"],[22942,"후열 저챗"]]},
+    {"id":"OsMiHeBin-o","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"사장님의 3D 데뷔!! 3D가 쉬워 보이드나!✨ [강지 3D 데뷔 같이보기 + 마크 스텔 서버 | 2026.12.01]","pub":1796421034000,"liveStart":null,"liveEnd":null,"dur":24998,"titleDate":"2026-12-01","chapters":[[0,"본녀 강림"],[1405,"강지 3D 데뷔 같이보기"],[6418,"마크 스텔 서버"],[24290,"후열 저챗"]]},
     {"id":"WEHQbUMAPxA","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"ASMR이 끝난 후...❤️ [저스트 채팅 | 2026.11.28]","pub":1796112925000,"liveStart":null,"liveEnd":null,"dur":3473,"titleDate":"2026-11-28","chapters":[]},
     {"id":"cqrVFBhpVDQ","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"나랑 여자친구 단둘이💕 [ASMR]","pub":1796112036000,"liveStart":null,"liveEnd":null,"dur":6363,"titleDate":null,"chapters":[]},
     {"id":"QrPtD0DKBMQ","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"\"이거 공포게임이에요?\"💀 [마녀의 집 + 리그 오브 레전드 | 2026.11.26]","pub":1795843829000,"liveStart":null,"liveEnd":null,"dur":20741,"titleDate":"2026-11-26","chapters":[[0,"인트로"],[307,"본녀 강림"],[3491,"마녀의 집"],[9991,"중간 저챗"],[10753,"리그 오브 레전드"],[17412,"후열 저챗"]]},

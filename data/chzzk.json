@@ -1,10 +1,12 @@
 {
- "updatedAt": 1796417398850,
+ "updatedAt": 1796456638962,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
-    {"no":16512690,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"TCG 카드 샵 시뮬레이터","pub":1796409301644,"open":null,"dur":43554},
+    {"no":16517316,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796452703219,"open":null,"dur":8077},
+    {"no":16516221,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796444493465,"open":null,"dur":1006},
+    {"no":16512690,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"TCG 카드 샵 시뮬레이터","pub":1796409301644,"open":null,"dur":43551},
     {"no":16480191,"title":"오렌지만 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796237985343,"open":null,"dur":49314},
     {"no":16428596,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"","pub":1795965117376,"open":null,"dur":33421},
     {"no":16375010,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"","pub":1795711478016,"open":null,"dur":24780},
@@ -4894,7 +4896,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
-    {"no":16511844,"title":"시차 증명할게요","type":"REPLAY","cat":"마인크래프트","pub":1796406648194,"open":null,"dur":31120},
+    {"no":16511844,"title":"시차 증명할게요","type":"REPLAY","cat":"마인크래프트","pub":1796406648194,"open":null,"dur":31119},
     {"no":16477856,"title":"춥고싶어 더 롱 다크","type":"REPLAY","cat":"더 롱 다크","pub":1796229697024,"open":null,"dur":30708},
     {"no":16444188,"title":"후열 마끼끼","type":"REPLAY","cat":"마인크래프트","pub":1796052637517,"open":null,"dur":24721},
     {"no":16432597,"title":"생존 전문 스트리머 더 롱 다크","type":"REPLAY","cat":"더 롱 다크","pub":1795977840278,"open":null,"dur":34433},
