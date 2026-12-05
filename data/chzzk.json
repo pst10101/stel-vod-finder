@@ -1,10 +1,11 @@
 {
- "updatedAt": 1796456638962,
+ "updatedAt": 1796502524573,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
-    {"no":16517316,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796452703219,"open":null,"dur":8077},
+    {"no":16522438,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796476295781,"open":null,"dur":23262},
+    {"no":16517316,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796452703219,"open":null,"dur":8075},
     {"no":16516221,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796444493465,"open":null,"dur":1006},
     {"no":16512690,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"TCG 카드 샵 시뮬레이터","pub":1796409301644,"open":null,"dur":43551},
     {"no":16480191,"title":"오렌지만 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796237985343,"open":null,"dur":49314},
@@ -1459,6 +1460,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16525183,"title":"테라리아 4일차! 오늘은 붉은 지역(이름 까먹음) 탐험가기!","type":"REPLAY","cat":"talk","pub":1796483746756,"open":null,"dur":29370},
     {"no":16508236,"title":"오늘도 즐거운 테라리아 탐험! 3일차","type":"REPLAY","cat":"talk","pub":1796397631924,"open":null,"dur":12181},
     {"no":16493687,"title":"테라리아 2일차","type":"REPLAY","cat":"talk","pub":1796314603821,"open":null,"dur":16295},
     {"no":16486960,"title":"테라리아 2일차 알아보기!","type":"REPLAY","cat":"talk","pub":1796297836435,"open":null,"dur":5595},
@@ -1791,6 +1793,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16523594,"title":"진짜 공겜시작","type":"REPLAY","cat":"talk","pub":1796479850700,"open":null,"dur":21190},
     {"no":16488460,"title":"숨겨왓던 나의 모습","type":"REPLAY","cat":"talk","pub":1796303903502,"open":null,"dur":12814},
     {"no":16477854,"title":"스텔라이브의 장산범입니다 (유니버스 더빙 게임 합방!!!)","type":"REPLAY","cat":"talk","pub":1796229599891,"open":null,"dur":25303},
     {"no":16461217,"title":"시라유키 히나(\n@Shirayukihina_\n) 님이 당신을 팔로우했습니다","type":"REPLAY","cat":"talk","pub":1796142342842,"open":null,"dur":21939},
@@ -3400,6 +3403,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16528851,"title":"부기랑 봇뜌우우우우","type":"REPLAY","cat":"talk","pub":1796493089303,"open":null,"dur":24205},
     {"no":16511804,"title":"마꾸꾸마꾸꾸마꾸마꾸마꾸꾸ㅜ","type":"REPLAY","cat":"마인크래프트","pub":1796406425997,"open":null,"dur":25540},
     {"no":16476750,"title":"유니버스가 모이면... [더보기] 합방","type":"REPLAY","cat":"talk","pub":1796226955830,"open":null,"dur":19207},
     {"no":16463356,"title":"감쟈띠 3d데뷔 같이보기😏","type":"REPLAY","cat":"마인크래프트","pub":1796149361142,"open":null,"dur":26026},
@@ -4124,6 +4128,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16526825,"title":"리떨깜빠니 (w. 붘초딩, 랑초딩, 리아가)","type":"REPLAY","cat":"리썰 컴퍼니","pub":1796487440530,"open":null,"dur":31268},
     {"no":16508644,"title":"지금은 쭈냥언니랑 레나와 비방티당스도 함께 있습니다","type":"REPLAY","cat":"덤스터 갱","pub":1796398369621,"open":null,"dur":11022},
     {"no":16504190,"title":"Be 정상회담 (W.채현찌,달콤레나,너불,김진우,김뿡)","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796387130464,"open":null,"dur":21279},
     {"no":16488505,"title":"겜추게보깅","type":"REPLAY","cat":"talk","pub":1796303474716,"open":null,"dur":22407},
@@ -4896,6 +4901,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16528822,"title":"리제선배랑 롤 한판하고 가기 아배구팡","type":"REPLAY","cat":"리그 오브 레전드","pub":1796493115263,"open":null,"dur":31332},
     {"no":16511844,"title":"시차 증명할게요","type":"REPLAY","cat":"마인크래프트","pub":1796406648194,"open":null,"dur":31119},
     {"no":16477856,"title":"춥고싶어 더 롱 다크","type":"REPLAY","cat":"더 롱 다크","pub":1796229697024,"open":null,"dur":30708},
     {"no":16444188,"title":"후열 마끼끼","type":"REPLAY","cat":"마인크래프트","pub":1796052637517,"open":null,"dur":24721},
@@ -5605,7 +5611,8 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
-    {"no":16508775,"title":"잠깐 농사하기","type":"REPLAY","cat":"마인크래프트","pub":1796398810256,"open":null,"dur":17002},
+    {"no":16522733,"title":"리~썰을 타비랑부키 와 함께!","type":"REPLAY","cat":"리썰 컴퍼니","pub":1796477135635,"open":null,"dur":12890},
+    {"no":16508775,"title":"[광고] 왈츠앤잼, 웰메이드 신작 액션 어드벤처를 린과 함께!","type":"REPLAY","cat":"왈츠앤잼","pub":1796398810256,"open":null,"dur":17002},
     {"no":16461588,"title":"불쾌함 없애기 권법","type":"REPLAY","cat":"마인크래프트","pub":1796143220526,"open":null,"dur":16626},
     {"no":16445733,"title":"플라밍고","type":"REPLAY","cat":"마인크래프트","pub":1796056297824,"open":null,"dur":12071},
     {"no":16429132,"title":"냠","type":"REPLAY","cat":"마인크래프트","pub":1795966189569,"open":null,"dur":17283},
@@ -6233,6 +6240,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16525040,"title":"아니 청소겜인줄알았는데 자꾸 눈물자극함 뭐임 이거","type":"REPLAY","cat":"리나의 청소 이야기","pub":1796484050486,"open":null,"dur":25321},
     {"no":16505628,"title":"오늘도 어김없이","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796391804216,"open":null,"dur":23716},
     {"no":16491744,"title":"왔구나... 오늘이... 4~5챕","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796310896843,"open":null,"dur":29052},
     {"no":16471480,"title":"섬 쨰끔","type":"REPLAY","cat":"이터널 리턴","pub":1796215399718,"open":null,"dur":14649},
@@ -7509,6 +7517,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
+    {"no":16521954,"title":"버튜버를 키워보겠습니다","type":"REPLAY","cat":"종합 게임","pub":1796474686275,"open":null,"dur":20941},
     {"no":16488469,"title":"민초 먹어보기 + 스껄 !!!!!!","type":"REPLAY","cat":"스컬: 더 히어로 슬레이어","pub":1796303784846,"open":null,"dur":23587},
     {"no":16475973,"title":"공포진단 + 스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1796225236882,"open":null,"dur":31811},
     {"no":16441573,"title":"사과게임 시참 + 앙빅 4성 달리기 + 노래쪼꼼","type":"REPLAY","cat":"마인크래프트","pub":1796047028906,"open":null,"dur":21358},
@@ -7550,6 +7559,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16527367,"title":"리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배, 린선배","type":"REPLAY","cat":"talk","pub":1796489627438,"open":null,"dur":27365},
     {"no":16506633,"title":"과자파티 냠냠 [수상한 종교 파헤치기 + 공포진단게임]","type":"REPLAY","cat":"talk","pub":1796394913572,"open":null,"dur":26311},
     {"no":16478858,"title":"랑이는 리듬타고옴~ [얼불춤 + 스텔마크]","type":"REPLAY","cat":"마인크래프트","pub":1796232966739,"open":null,"dur":37350},
     {"no":16462271,"title":"랑키로 드가쟈 [세키로 + 스텔마크]","type":"REPLAY","cat":"마인크래프트","pub":1796145741963,"open":null,"dur":36524},
@@ -7594,6 +7604,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16529222,"title":"리그오브레전드하나요","type":"REPLAY","cat":"리그 오브 레전드","pub":1796494499458,"open":null,"dur":21920},
     {"no":16512939,"title":"흐으어어어엇","type":"REPLAY","cat":"마인크래프트","pub":1796410369866,"open":null,"dur":23233},
     {"no":16504100,"title":"하나요 히요리(1300) / 상태이상","type":"REPLAY","cat":"talk","pub":1796410369145,"open":null,"dur":903},
     {"no":16497438,"title":"🔴하나요 히...님의 라이브 시작","type":"REPLAY","cat":"마인크래프트","pub":1796332376814,"open":null,"dur":30795},
@@ -7645,6 +7656,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
+    {"no":16521544,"title":"돌아온 노인(형) 코래방 !","type":"REPLAY","cat":"음악/노래","pub":1796473064931,"open":null,"dur":8281},
     {"no":16503621,"title":"안정형 메리 키타!","type":"REPLAY","cat":"talk","pub":1796386128762,"open":null,"dur":15510},
     {"no":16473398,"title":"안뇽~?! 하세용?! [포지텍스 + 스텔마크]","type":"REPLAY","cat":"마인크래프트","pub":1796220485731,"open":null,"dur":22000},
     {"no":16462473,"title":"아니라고 아니라고 아니라고 [스토리텔러 + 스텔 마크]","type":"REPLAY","cat":"마인크래프트","pub":1796146155458,"open":null,"dur":35595},
