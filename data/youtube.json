@@ -1,8 +1,9 @@
 {
- "updatedAt": 1796542218361,
+ "updatedAt": 1796589010543,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"DDTRhWQesqQ","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 22일 |  말하지 않아도 괜찮아요 (W. 고차비, 이초홍, 이글콥 / 포트나이트, 미메시스 )","pub":1796547617000,"liveStart":null,"liveEnd":null,"dur":19643,"titleDate":"2026-11-22","chapters":[]},
     {"id":"xneiqfDbxeQ","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 20일 | 사장님 축지법 쓰신다 ( W. 린 / Nomad Drive  )","pub":1796461229000,"liveStart":null,"liveEnd":null,"dur":30110,"titleDate":"2026-11-20","chapters":[]},
     {"id":"N5GyAAf8Sfo","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 19일 | 살려주세요!!! ( 마작, 발로란트 내전 )","pub":1796296375000,"liveStart":null,"liveEnd":null,"dur":45982,"titleDate":"2026-11-19","chapters":[[0,"시작"],[1260,"마작"],[7560,"발로란트"]]},
     {"id":"mOi_jv4YCj4","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 11월 16일 | 많이 변했네??? ( W.리코, 이춘향, 김블루, 후추, 꽃핀 / 발로란트, 갓필드 )","pub":1796115866000,"liveStart":null,"liveEnd":null,"dur":32962,"titleDate":"2026-11-16","chapters":[[0,"시작"],[6360,"발로란트"],[28380,"갓필드"]]},
@@ -5887,6 +5888,7 @@
   },
   "@shibukireplay": {
    "videos": [
+    {"id":"RK-abR_wtqo","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"그날 린의 세상은 무너졌다 [더브 나이트 라이브+스텔마크#21][2026.11.30]","pub":1796576133000,"liveStart":null,"liveEnd":null,"dur":9168,"titleDate":"2026-11-30","chapters":[[0,"저스트 채팅"],[2362,"스텔마크"]]},
     {"id":"pwH3rJSYAy8","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"안녕하세요 생존 전문가 시부키입니다 [더 롱 다크+이스케이프 프롬 덕코프][2026.11.29]","pub":1796222777000,"liveStart":null,"liveEnd":null,"dur":34105,"titleDate":"2026-11-29","chapters":[[0,"저스트 채팅"],[3543,"더 롱 다크"],[32460,"이스케이프 프롬 덕코프"]]},
     {"id":"mssR15mXC_s","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"BK건설 정상영업 합니다 [카페탐방+스텔마크#20][2026.11.28]","pub":1796195592000,"liveStart":null,"liveEnd":null,"dur":29114,"titleDate":"2026-11-28","chapters":[[0,"저스트 채팅"],[2412,"카페탐방"],[12110,"스텔 마크"]]},
     {"id":"QhqRzVs7CFY","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"스텔 5인큐 출동! [롤w.린,리코,토아,메리][2026.11.27]","pub":1796049453000,"liveStart":null,"liveEnd":null,"dur":23776,"titleDate":"2026-11-27","chapters":[[0,"저스트 채팅"],[3317,"디코입장"],[3960,"증바람"],[13055,"협곡"]]},
@@ -6597,6 +6599,7 @@
   },
   "@rinreplay": {
    "videos": [
+    {"id":"DwtyWSOkaO8","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/06 | 쁘띠플래닛 (W. 타비, 부키) ] - 린 다시보기","pub":1796578985000,"liveStart":null,"liveEnd":null,"dur":15479,"titleDate":"2026-12-06","chapters":[]},
     {"id":"ItOiTKHDjug","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/05 | 리썰컴퍼니 (W. 리제, 타비, 부키, 랑) ] - 린 다시보기","pub":1796539317000,"liveStart":null,"liveEnd":null,"dur":12894,"titleDate":"2026-12-05","chapters":[]},
     {"id":"V_lTsSAbvs0","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/04 | 왈츠앤잼 ] - 린 다시보기","pub":1796461234000,"liveStart":null,"liveEnd":null,"dur":16424,"titleDate":"2026-12-04","chapters":[]},
     {"id":"FnypL_FiEZM","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/01 | 공포진단게임 + 스텔마크 ] - 린 다시보기","pub":1796295832000,"liveStart":null,"liveEnd":null,"dur":16630,"titleDate":"2026-12-01","chapters":[]},
@@ -7199,6 +7202,7 @@
   },
   "@nana_replay": {
    "videos": [
+    {"id":"sJtc_3SezXw","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/6 ] 간만에 흥이 올랐나. [나나 노래방송] | 나나 다시보기","pub":1796569216000,"liveStart":null,"liveEnd":null,"dur":13037,"titleDate":"2026-12-06","chapters":[]},
     {"id":"Ea8XWSU1wsk","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/5 ] 젠장 내가 무서워하는 게 더 있다니 [공포진단게임 / 리나의 청소이야기] | 나나 다시보기","pub":1796495349000,"liveStart":null,"liveEnd":null,"dur":25326,"titleDate":"2026-12-05","chapters":[]},
     {"id":"FIzda0_QM9U","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/4 ] 와 얘 돌아버리겠네 진짜 [마법소녀의 마녀재판 #6] | 나나 다시보기","pub":1796401764000,"liveStart":null,"liveEnd":null,"dur":23721,"titleDate":"2026-12-04","chapters":[]},
     {"id":"RCZQGnx7S_I","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/3 ] 아무래도 내가 마녀인듯? ㅇㅇ [마법소녀의 마녀재판 #4~5] | 나나 다시보기","pub":1796315862000,"liveStart":null,"liveEnd":null,"dur":29056,"titleDate":"2026-12-03","chapters":[]},
