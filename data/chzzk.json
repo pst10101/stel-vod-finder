@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796630812073,
+ "updatedAt": 1796695128054,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -774,6 +774,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16558129,"title":"인생 첫 야스오","type":"REPLAY","cat":"리그 오브 레전드","pub":1796658639462,"open":null,"dur":27561},
     {"no":16539960,"title":"4기생 기강 잡기 vs랑","type":"REPLAY","cat":"talk","pub":1796564913443,"open":null,"dur":41351},
     {"no":16489498,"title":"진짜 공포겜 오늘만임니다 하 ,,,","type":"REPLAY","cat":"talk","pub":1796306142443,"open":null,"dur":17309},
     {"no":16474596,"title":"하 공포겜 다 하게 만들어넣고 다 끝나고나서 그정돈가? 이럴거면 시키지말던가해","type":"REPLAY","cat":"마인크래프트","pub":1796223032284,"open":null,"dur":29875},
@@ -1462,6 +1463,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16555905,"title":"테라리아 잠깐 5일차 렛츠고!","type":"REPLAY","cat":"talk","pub":1796653979530,"open":null,"dur":21567},
     {"no":16525183,"title":"테라리아 4일차! 오늘은 붉은 지역(이름 까먹음) 탐험가기!","type":"REPLAY","cat":"talk","pub":1796483746756,"open":null,"dur":29369},
     {"no":16508236,"title":"오늘도 즐거운 테라리아 탐험! 3일차","type":"REPLAY","cat":"talk","pub":1796397631924,"open":null,"dur":12181},
     {"no":16493687,"title":"테라리아 2일차","type":"REPLAY","cat":"talk","pub":1796314603821,"open":null,"dur":16295},
@@ -2614,6 +2616,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16556121,"title":"+ㅁ+","type":"REPLAY","cat":"talk","pub":1796654258986,"open":null,"dur":11915},
     {"no":16507238,"title":"호호이~","type":"REPLAY","cat":"마인크래프트","pub":1796395920713,"open":null,"dur":22774},
     {"no":16487737,"title":"냥","type":"REPLAY","cat":"talk","pub":1796301187378,"open":null,"dur":18733},
     {"no":16476509,"title":"유니버스 모여 더빙게임","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796226558238,"open":null,"dur":28821},
@@ -3405,6 +3408,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16558807,"title":"기분탓인데기분탓인가?기분 아 기분탓게임","type":"REPLAY","cat":"talk","pub":1796660092495,"open":null,"dur":18366},
     {"no":16528851,"title":"부기랑 봇뜌우우우우","type":"REPLAY","cat":"talk","pub":1796493089303,"open":null,"dur":24204},
     {"no":16511804,"title":"마꾸꾸마꾸꾸마꾸마꾸마꾸꾸ㅜ","type":"REPLAY","cat":"마인크래프트","pub":1796406425997,"open":null,"dur":25540},
     {"no":16476750,"title":"유니버스가 모이면... [더보기] 합방","type":"REPLAY","cat":"talk","pub":1796226955830,"open":null,"dur":19207},
@@ -5615,6 +5619,7 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
+    {"no":16553939,"title":"훈수해도모름","type":"REPLAY","cat":"전략적 팀 전투","pub":1796648769401,"open":null,"dur":14627},
     {"no":16540720,"title":"[광고] 쁘띠플래닛 타비선배와 부키와 함께 힐링하기!!!!","type":"REPLAY","cat":"쁘띠플래닛","pub":1796566377215,"open":null,"dur":15475},
     {"no":16522733,"title":"리~썰을 타비랑부키 와 함께!","type":"REPLAY","cat":"리썰 컴퍼니","pub":1796477135635,"open":null,"dur":12890},
     {"no":16508775,"title":"[광고] 왈츠앤잼, 웰메이드 신작 액션 어드벤처를 린과 함께!","type":"REPLAY","cat":"왈츠앤잼","pub":1796398810256,"open":null,"dur":17002},
@@ -6245,6 +6250,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16553789,"title":"에혐 치료제","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796648425152,"open":null,"dur":17564},
     {"no":16540249,"title":"일요일을 어떻게 보내야 할까","type":"REPLAY","cat":"음악/노래","pub":1796565174166,"open":null,"dur":13032},
     {"no":16525040,"title":"아니 청소겜인줄알았는데 자꾸 눈물자극함 뭐임 이거","type":"REPLAY","cat":"리나의 청소 이야기","pub":1796484050486,"open":null,"dur":25321},
     {"no":16505628,"title":"오늘도 어김없이","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796391804216,"open":null,"dur":23716},
@@ -7524,7 +7530,8 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
-    {"no":16521954,"title":"버튜버를 키워보겠습니다","type":"REPLAY","cat":"종합 게임","pub":1796474686275,"open":null,"dur":20941},
+    {"no":16560587,"title":"요리 ASMR 합방 후기 + 더빙게임 + 단풍치우는 게임","type":"REPLAY","cat":"리프 잇 얼론","pub":1796665832452,"open":null,"dur":30986},
+    {"no":16521954,"title":"아이큐 테스트 + 버튜버 키우기","type":"REPLAY","cat":"종합 게임","pub":1796474686275,"open":null,"dur":20941},
     {"no":16488469,"title":"민초 먹어보기 + 스껄 !!!!!!","type":"REPLAY","cat":"스컬: 더 히어로 슬레이어","pub":1796303784846,"open":null,"dur":23587},
     {"no":16475973,"title":"공포진단 + 스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1796225236882,"open":null,"dur":31811},
     {"no":16441573,"title":"사과게임 시참 + 앙빅 4성 달리기 + 노래쪼꼼","type":"REPLAY","cat":"마인크래프트","pub":1796047028906,"open":null,"dur":21358},
@@ -7566,6 +7573,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16558511,"title":"[고시원 공포겜 + 트럼본게임 + 유리옮기기, 명화그리기w.요리]","type":"REPLAY","cat":"종합 게임","pub":1796661267781,"open":null,"dur":34170},
     {"no":16544136,"title":"랑 이 우 승 ㅋ.ㅋ [51가지 게임 w.유니선배 + 스텔마크]","type":"REPLAY","cat":"마인크래프트","pub":1796575490688,"open":null,"dur":30165},
     {"no":16527367,"title":"리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배, 린선배","type":"REPLAY","cat":"talk","pub":1796489627438,"open":null,"dur":27363},
     {"no":16506633,"title":"과자파티 냠냠 [수상한 종교 파헤치기 + 공포진단게임]","type":"REPLAY","cat":"talk","pub":1796394913572,"open":null,"dur":26311},
@@ -7612,6 +7620,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16562320,"title":"새벽..... 하나요","type":"REPLAY","cat":"마인크래프트","pub":1796681072412,"open":null,"dur":35322},
     {"no":16546919,"title":"빵토아와 뿌레드의 협동","type":"REPLAY","cat":"브레드와 프레드","pub":1796587775069,"open":null,"dur":22155},
     {"no":16529222,"title":"리그오브레전드하나요","type":"REPLAY","cat":"리그 오브 레전드","pub":1796494499458,"open":null,"dur":21919},
     {"no":16512939,"title":"흐으어어어엇","type":"REPLAY","cat":"마인크래프트","pub":1796410369866,"open":null,"dur":23233},
