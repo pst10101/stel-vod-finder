@@ -1,9 +1,10 @@
 {
- "updatedAt": 1796695128054,
+ "updatedAt": 1796754173553,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
+    {"no":16570920,"title":"뉴네오 강지 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739504747,"open":null,"dur":29421},
     {"no":16540859,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796566809117,"open":null,"dur":36713},
     {"no":16522438,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796476295781,"open":null,"dur":23262},
     {"no":16517316,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796452703219,"open":null,"dur":8075},
@@ -774,6 +775,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16574032,"title":"한국 3일차 명작이라던 게임 해볼게용","type":"REPLAY","cat":"talk","pub":1796745926964,"open":null,"dur":23259},
     {"no":16558129,"title":"인생 첫 야스오","type":"REPLAY","cat":"리그 오브 레전드","pub":1796658639462,"open":null,"dur":27561},
     {"no":16539960,"title":"4기생 기강 잡기 vs랑","type":"REPLAY","cat":"talk","pub":1796564913443,"open":null,"dur":41351},
     {"no":16489498,"title":"진짜 공포겜 오늘만임니다 하 ,,,","type":"REPLAY","cat":"talk","pub":1796306142443,"open":null,"dur":17309},
@@ -1797,6 +1799,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16575908,"title":"[마르코프] 히나식 오픈런 하기","type":"REPLAY","cat":"마인크래프트","pub":1796751501542,"open":null,"dur":30307},
     {"no":16523594,"title":"진짜 공겜시작","type":"REPLAY","cat":"talk","pub":1796479850700,"open":null,"dur":21190},
     {"no":16488460,"title":"숨겨왓던 나의 모습","type":"REPLAY","cat":"talk","pub":1796303903502,"open":null,"dur":12814},
     {"no":16477854,"title":"스텔라이브의 장산범입니다 (유니버스 더빙 게임 합방!!!)","type":"REPLAY","cat":"talk","pub":1796229599891,"open":null,"dur":25303},
@@ -2616,6 +2619,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16571400,"title":"끼야얏","type":"REPLAY","cat":"talk","pub":1796740713806,"open":null,"dur":25302},
     {"no":16556121,"title":"+ㅁ+","type":"REPLAY","cat":"talk","pub":1796654258986,"open":null,"dur":11915},
     {"no":16507238,"title":"호호이~","type":"REPLAY","cat":"마인크래프트","pub":1796395920713,"open":null,"dur":22774},
     {"no":16487737,"title":"냥","type":"REPLAY","cat":"talk","pub":1796301187378,"open":null,"dur":18733},
@@ -4908,6 +4912,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16575528,"title":"흥얼흥얼광질타임","type":"REPLAY","cat":"마인크래프트","pub":1796750160375,"open":null,"dur":29273},
     {"no":16544046,"title":"레베루업","type":"REPLAY","cat":"리그 오브 레전드","pub":1796574292698,"open":null,"dur":26141},
     {"no":16528822,"title":"리제선배랑 롤 한판하고 가기 아배구팡","type":"REPLAY","cat":"리그 오브 레전드","pub":1796493115263,"open":null,"dur":31332},
     {"no":16511844,"title":"시차 증명할게요","type":"REPLAY","cat":"마인크래프트","pub":1796406648194,"open":null,"dur":31119},
@@ -6250,6 +6255,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16571070,"title":"ㅈ댄더빙겜 (w. 핑맨님, 강소연님, 너불님, 사장님)","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739834562,"open":null,"dur":17330},
     {"no":16553789,"title":"에혐 치료제","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796648425152,"open":null,"dur":17564},
     {"no":16540249,"title":"일요일을 어떻게 보내야 할까","type":"REPLAY","cat":"음악/노래","pub":1796565174166,"open":null,"dur":13032},
     {"no":16525040,"title":"아니 청소겜인줄알았는데 자꾸 눈물자극함 뭐임 이거","type":"REPLAY","cat":"리나의 청소 이야기","pub":1796484050486,"open":null,"dur":25321},
@@ -6864,6 +6870,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16571324,"title":"스텔마크 후열 드갖네에","type":"REPLAY","cat":"talk","pub":1796740559340,"open":null,"dur":23293},
     {"no":16538577,"title":"안냥 우중충한 하늘아","type":"REPLAY","cat":"talk","pub":1796560057452,"open":null,"dur":19286},
     {"no":16507887,"title":"힐링으로 노래 불러","type":"REPLAY","cat":"음악/노래","pub":1796397307137,"open":null,"dur":26812},
     {"no":16490703,"title":"JUST 놀 기 놀 기 권 법","type":"REPLAY","cat":"talk","pub":1796308763172,"open":null,"dur":21907},
@@ -7620,7 +7627,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
-    {"no":16562320,"title":"새벽..... 하나요","type":"REPLAY","cat":"마인크래프트","pub":1796681072412,"open":null,"dur":35322},
+    {"no":16562320,"title":"새벽..... 하나요","type":"REPLAY","cat":"마인크래프트","pub":1796681072412,"open":null,"dur":35321},
     {"no":16546919,"title":"빵토아와 뿌레드의 협동","type":"REPLAY","cat":"브레드와 프레드","pub":1796587775069,"open":null,"dur":22155},
     {"no":16529222,"title":"리그오브레전드하나요","type":"REPLAY","cat":"리그 오브 레전드","pub":1796494499458,"open":null,"dur":21919},
     {"no":16512939,"title":"흐으어어어엇","type":"REPLAY","cat":"마인크래프트","pub":1796410369866,"open":null,"dur":23233},
@@ -7674,6 +7681,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
+    {"no":16571296,"title":"내가 왜 정실을 구하려고 했을까 [점프 킹 + 언패킹]","type":"REPLAY","cat":"talk","pub":1796742247212,"open":null,"dur":25254},
     {"no":16537564,"title":"내가 똑똑이라고? [iq 테스트 + 스텔 마크]","type":"REPLAY","cat":"talk","pub":1796557804596,"open":null,"dur":17242},
     {"no":16521544,"title":"돌아온 노인(형) 코래방 !","type":"REPLAY","cat":"음악/노래","pub":1796473064931,"open":null,"dur":8281},
     {"no":16503621,"title":"안정형 메리 키타!","type":"REPLAY","cat":"talk","pub":1796386128762,"open":null,"dur":15510},
