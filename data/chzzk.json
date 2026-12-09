@@ -1,10 +1,10 @@
 {
- "updatedAt": 1796754173553,
+ "updatedAt": 1796815162483,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
-    {"no":16570920,"title":"뉴네오 강지 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739504747,"open":null,"dur":29421},
+    {"no":16570920,"title":"뉴네오 강지 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739504747,"open":null,"dur":29420},
     {"no":16540859,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796566809117,"open":null,"dur":36713},
     {"no":16522438,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796476295781,"open":null,"dur":23262},
     {"no":16517316,"title":"치지직컵 같이보쟈 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"리그 오브 레전드","pub":1796452703219,"open":null,"dur":8075},
@@ -1799,7 +1799,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
-    {"no":16575908,"title":"[마르코프] 히나식 오픈런 하기","type":"REPLAY","cat":"마인크래프트","pub":1796751501542,"open":null,"dur":30307},
+    {"no":16575908,"title":"[마르코프] 히나식 오픈런 하기","type":"REPLAY","cat":"마인크래프트","pub":1796751501542,"open":null,"dur":30306},
     {"no":16523594,"title":"진짜 공겜시작","type":"REPLAY","cat":"talk","pub":1796479850700,"open":null,"dur":21190},
     {"no":16488460,"title":"숨겨왓던 나의 모습","type":"REPLAY","cat":"talk","pub":1796303903502,"open":null,"dur":12814},
     {"no":16477854,"title":"스텔라이브의 장산범입니다 (유니버스 더빙 게임 합방!!!)","type":"REPLAY","cat":"talk","pub":1796229599891,"open":null,"dur":25303},
@@ -2619,7 +2619,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
-    {"no":16571400,"title":"끼야얏","type":"REPLAY","cat":"talk","pub":1796740713806,"open":null,"dur":25302},
+    {"no":16571400,"title":"끼야얏","type":"REPLAY","cat":"talk","pub":1796740713806,"open":null,"dur":25301},
     {"no":16556121,"title":"+ㅁ+","type":"REPLAY","cat":"talk","pub":1796654258986,"open":null,"dur":11915},
     {"no":16507238,"title":"호호이~","type":"REPLAY","cat":"마인크래프트","pub":1796395920713,"open":null,"dur":22774},
     {"no":16487737,"title":"냥","type":"REPLAY","cat":"talk","pub":1796301187378,"open":null,"dur":18733},
@@ -3412,6 +3412,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16577815,"title":"[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기","type":"REPLAY","cat":"talk","pub":1796762131951,"open":null,"dur":29609},
     {"no":16558807,"title":"기분탓인데기분탓인가?기분 아 기분탓게임","type":"REPLAY","cat":"talk","pub":1796660092495,"open":null,"dur":18366},
     {"no":16528851,"title":"부기랑 봇뜌우우우우","type":"REPLAY","cat":"talk","pub":1796493089303,"open":null,"dur":24204},
     {"no":16511804,"title":"마꾸꾸마꾸꾸마꾸마꾸마꾸꾸ㅜ","type":"REPLAY","cat":"마인크래프트","pub":1796406425997,"open":null,"dur":25540},
@@ -4912,7 +4913,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
-    {"no":16575528,"title":"흥얼흥얼광질타임","type":"REPLAY","cat":"마인크래프트","pub":1796750160375,"open":null,"dur":29273},
+    {"no":16575528,"title":"흥얼흥얼광질타임","type":"REPLAY","cat":"마인크래프트","pub":1796750160375,"open":null,"dur":29272},
     {"no":16544046,"title":"레베루업","type":"REPLAY","cat":"리그 오브 레전드","pub":1796574292698,"open":null,"dur":26141},
     {"no":16528822,"title":"리제선배랑 롤 한판하고 가기 아배구팡","type":"REPLAY","cat":"리그 오브 레전드","pub":1796493115263,"open":null,"dur":31332},
     {"no":16511844,"title":"시차 증명할게요","type":"REPLAY","cat":"마인크래프트","pub":1796406648194,"open":null,"dur":31119},
@@ -6870,7 +6871,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
-    {"no":16571324,"title":"스텔마크 후열 드갖네에","type":"REPLAY","cat":"talk","pub":1796740559340,"open":null,"dur":23293},
+    {"no":16571324,"title":"스텔마크 후열 드갖네에","type":"REPLAY","cat":"talk","pub":1796740559340,"open":null,"dur":23292},
     {"no":16538577,"title":"안냥 우중충한 하늘아","type":"REPLAY","cat":"talk","pub":1796560057452,"open":null,"dur":19286},
     {"no":16507887,"title":"힐링으로 노래 불러","type":"REPLAY","cat":"음악/노래","pub":1796397307137,"open":null,"dur":26812},
     {"no":16490703,"title":"JUST 놀 기 놀 기 권 법","type":"REPLAY","cat":"talk","pub":1796308763172,"open":null,"dur":21907},
@@ -7681,7 +7682,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
-    {"no":16571296,"title":"내가 왜 정실을 구하려고 했을까 [점프 킹 + 언패킹]","type":"REPLAY","cat":"talk","pub":1796742247212,"open":null,"dur":25254},
+    {"no":16571296,"title":"내가 왜 정실을 구하려고 했을까 [점프 킹 + 언패킹]","type":"REPLAY","cat":"talk","pub":1796742247212,"open":null,"dur":25252},
     {"no":16537564,"title":"내가 똑똑이라고? [iq 테스트 + 스텔 마크]","type":"REPLAY","cat":"talk","pub":1796557804596,"open":null,"dur":17242},
     {"no":16521544,"title":"돌아온 노인(형) 코래방 !","type":"REPLAY","cat":"음악/노래","pub":1796473064931,"open":null,"dur":8281},
     {"no":16503621,"title":"안정형 메리 키타!","type":"REPLAY","cat":"talk","pub":1796386128762,"open":null,"dur":15510},
