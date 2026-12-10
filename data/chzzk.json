@@ -1,9 +1,10 @@
 {
- "updatedAt": 1796871599515,
+ "updatedAt": 1796942427898,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
+    {"no":16602195,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796910346525,"open":null,"dur":20437},
     {"no":16585202,"title":"발로란트 연말 파티 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"발로란트","pub":1796821663602,"open":null,"dur":17162},
     {"no":16570920,"title":"뉴네오 강지 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739504747,"open":null,"dur":29420},
     {"no":16540859,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1796566809117,"open":null,"dur":36713},
@@ -776,6 +777,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16610293,"title":"머랭케이크가 넘 맛있던 유니유니","type":"REPLAY","cat":"talk","pub":1796938529294,"open":null,"dur":51317},
     {"no":16574032,"title":"한국 3일차 명작이라던 게임 해볼게용","type":"REPLAY","cat":"talk","pub":1796745926964,"open":null,"dur":23259},
     {"no":16558129,"title":"인생 첫 야스오","type":"REPLAY","cat":"리그 오브 레전드","pub":1796658639462,"open":null,"dur":27561},
     {"no":16539960,"title":"4기생 기강 잡기 vs랑","type":"REPLAY","cat":"talk","pub":1796564913443,"open":null,"dur":41351},
@@ -1466,6 +1468,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16610240,"title":"스텔 좀보이드 ~좀보이드가 하고 싶은데 기왕 한다면 혼자보다는 다같이 하는게 좋지만 고수가 아닌 내가 서버를 만들어도 괜찮을까~ 의 서버장을 담당하고 있습니다.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796938327859,"open":null,"dur":45991},
     {"no":16589869,"title":"예쁜 여신님과 술게임 하는 게임","type":"REPLAY","cat":"talk","pub":1796831922337,"open":null,"dur":18006},
     {"no":16555905,"title":"테라리아 잠깐 5일차 렛츠고!","type":"REPLAY","cat":"talk","pub":1796653979530,"open":null,"dur":21567},
     {"no":16525183,"title":"테라리아 4일차! 오늘은 붉은 지역(이름 까먹음) 탐험가기!","type":"REPLAY","cat":"talk","pub":1796483746756,"open":null,"dur":29369},
@@ -1801,6 +1804,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16605375,"title":"외도마상 짓자","type":"REPLAY","cat":"마인크래프트","pub":1796916970486,"open":null,"dur":16296},
     {"no":16591891,"title":"사람이 되고 싶어요","type":"REPLAY","cat":"talk","pub":1796837330520,"open":null,"dur":23021},
     {"no":16575908,"title":"[마르코프] 히나식 오픈런 하기","type":"REPLAY","cat":"마인크래프트","pub":1796751501542,"open":null,"dur":30306},
     {"no":16523594,"title":"진짜 공겜시작","type":"REPLAY","cat":"talk","pub":1796479850700,"open":null,"dur":21190},
@@ -2622,6 +2626,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16602324,"title":"호앳","type":"REPLAY","cat":"talk","pub":1796910870647,"open":null,"dur":22175},
     {"no":16586666,"title":"흥유유유유유","type":"REPLAY","cat":"talk","pub":1796825520704,"open":null,"dur":21131},
     {"no":16571400,"title":"끼야얏","type":"REPLAY","cat":"talk","pub":1796740713806,"open":null,"dur":25301},
     {"no":16556121,"title":"+ㅁ+","type":"REPLAY","cat":"talk","pub":1796654258986,"open":null,"dur":11915},
@@ -3416,6 +3421,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16609623,"title":"저 뉴비 아닌데요??뉴비아니에요진짜","type":"REPLAY","cat":"talk","pub":1796931849086,"open":null,"dur":30586},
     {"no":16577815,"title":"[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기","type":"REPLAY","cat":"talk","pub":1796762131951,"open":null,"dur":29609},
     {"no":16558807,"title":"기분탓인데기분탓인가?기분 아 기분탓게임","type":"REPLAY","cat":"talk","pub":1796660092495,"open":null,"dur":18366},
     {"no":16528851,"title":"부기랑 봇뜌우우우우","type":"REPLAY","cat":"talk","pub":1796493089303,"open":null,"dur":24204},
@@ -4143,6 +4149,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16608985,"title":"스텔 좀보 서버가 열린대여","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796928069906,"open":null,"dur":39336},
     {"no":16590905,"title":"츄츄는 중대사항이야","type":"REPLAY","cat":"마인크래프트","pub":1796834418902,"open":null,"dur":27816},
     {"no":16540256,"title":"땁비입미닷","type":"REPLAY","cat":"talk","pub":1796565201210,"open":null,"dur":21843},
     {"no":16526825,"title":"리떨깜빠니 (w. 붘초딩, 랑초딩, 리아가)","type":"REPLAY","cat":"리썰 컴퍼니","pub":1796487440530,"open":null,"dur":31267},
@@ -4918,6 +4925,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16609335,"title":"스텔 쫌보이드다아아아아아아악!!!!!!!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796930397671,"open":null,"dur":39962},
     {"no":16575528,"title":"흥얼흥얼광질타임","type":"REPLAY","cat":"마인크래프트","pub":1796750160375,"open":null,"dur":29272},
     {"no":16544046,"title":"레베루업","type":"REPLAY","cat":"리그 오브 레전드","pub":1796574292698,"open":null,"dur":26141},
     {"no":16528822,"title":"리제선배랑 롤 한판하고 가기 아배구팡","type":"REPLAY","cat":"리그 오브 레전드","pub":1796493115263,"open":null,"dur":31332},
@@ -6261,6 +6269,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16599747,"title":"이제는 받아들인다","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796902004124,"open":null,"dur":18660},
     {"no":16571070,"title":"ㅈ댄더빙겜 (w. 핑맨님, 강소연님, 너불님, 사장님)","type":"REPLAY","cat":"더브 나이트 라이브","pub":1796739834562,"open":null,"dur":17330},
     {"no":16553789,"title":"에혐 치료제","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1796648425152,"open":null,"dur":17564},
     {"no":16540249,"title":"일요일을 어떻게 보내야 할까","type":"REPLAY","cat":"음악/노래","pub":1796565174166,"open":null,"dur":13032},
@@ -6876,6 +6885,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16609892,"title":"혼자가 아닌 좀보이드가 될거야 [멀드로에서 시작]","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796934270995,"open":null,"dur":43845},
     {"no":16571324,"title":"스텔마크 후열 드갖네에","type":"REPLAY","cat":"talk","pub":1796740559340,"open":null,"dur":23292},
     {"no":16538577,"title":"안냥 우중충한 하늘아","type":"REPLAY","cat":"talk","pub":1796560057452,"open":null,"dur":19286},
     {"no":16507887,"title":"힐링으로 노래 불러","type":"REPLAY","cat":"음악/노래","pub":1796397307137,"open":null,"dur":26812},
@@ -7543,6 +7553,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
+    {"no":16604105,"title":"스텔 좀보 서버 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796914701241,"open":null,"dur":24960},
     {"no":16560587,"title":"요리 ASMR 합방 후기 + 더빙게임 + 단풍치우는 게임","type":"REPLAY","cat":"리프 잇 얼론","pub":1796665832452,"open":null,"dur":30986},
     {"no":16521954,"title":"아이큐 테스트 + 버튜버 키우기","type":"REPLAY","cat":"종합 게임","pub":1796474686275,"open":null,"dur":20941},
     {"no":16488469,"title":"민초 먹어보기 + 스껄 !!!!!!","type":"REPLAY","cat":"스컬: 더 히어로 슬레이어","pub":1796303784846,"open":null,"dur":23587},
@@ -7586,8 +7597,9 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16609658,"title":"스텔 좀보섭에 호랑이 등장!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796933278598,"open":null,"dur":31221},
     {"no":16581830,"title":"그건..","type":"REPLAY","cat":"talk","pub":1796836140112,"open":null,"dur":4093},
-    {"no":16558511,"title":"[고시원 공포겜 + 트럼본게임 + 유리옮기기, 명화그리기w.요리]","type":"REPLAY","cat":"종합 게임","pub":1796661267781,"open":null,"dur":34170},
+    {"no":16558511,"title":"요리랑 랑이랑 [고시원 공포겜 + 트럼본게임 + 유리옮기기, 명화그리기w.요리]","type":"REPLAY","cat":"종합 게임","pub":1796661267781,"open":null,"dur":34170},
     {"no":16544136,"title":"랑 이 우 승 ㅋ.ㅋ [51가지 게임 w.유니선배 + 스텔마크]","type":"REPLAY","cat":"마인크래프트","pub":1796575490688,"open":null,"dur":30165},
     {"no":16527367,"title":"리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배, 린선배","type":"REPLAY","cat":"talk","pub":1796489627438,"open":null,"dur":27363},
     {"no":16506633,"title":"과자파티 냠냠 [수상한 종교 파헤치기 + 공포진단게임]","type":"REPLAY","cat":"talk","pub":1796394913572,"open":null,"dur":26311},
@@ -7634,6 +7646,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16610453,"title":"스텔 좀보이드로 까자!!!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796940761885,"open":null,"dur":35515},
     {"no":16591999,"title":"크헉 수요일?!!","type":"REPLAY","cat":"리그 오브 레전드","pub":1796837728154,"open":null,"dur":19765},
     {"no":16562320,"title":"새벽..... 하나요","type":"REPLAY","cat":"마인크래프트","pub":1796681072412,"open":null,"dur":35321},
     {"no":16546919,"title":"빵토아와 뿌레드의 협동","type":"REPLAY","cat":"브레드와 프레드","pub":1796587775069,"open":null,"dur":22155},
