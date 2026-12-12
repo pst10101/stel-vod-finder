@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797001454713,
+ "updatedAt": 1797067998555,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1468,6 +1468,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16625360,"title":"오류가 있던 항목을 수정했습니다. 다양한 확률을 수정했습니다. 편의성 업데이트를 진행했습니다.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797015872258,"open":null,"dur":38368},
     {"no":16610240,"title":"스텔 좀보이드 ~좀보이드가 하고 싶은데 기왕 한다면 혼자보다는 다같이 하는게 좋지만 고수가 아닌 내가 서버를 만들어도 괜찮을까~ 의 서버장을 담당하고 있습니다.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796938327859,"open":null,"dur":45991},
     {"no":16589869,"title":"예쁜 여신님과 술게임 하는 게임","type":"REPLAY","cat":"talk","pub":1796831922337,"open":null,"dur":18006},
     {"no":16555905,"title":"테라리아 잠깐 5일차 렛츠고!","type":"REPLAY","cat":"talk","pub":1796653979530,"open":null,"dur":21567},
@@ -3421,6 +3422,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16625437,"title":"좀비세상에서 제일 유용한건 골프채일까 빠따일까 칼일까 후라이팬일까","type":"REPLAY","cat":"talk","pub":1797016019124,"open":null,"dur":22933},
     {"no":16609623,"title":"저 뉴비 아닌데요??뉴비아니에요진짜","type":"REPLAY","cat":"talk","pub":1796931849086,"open":null,"dur":30585},
     {"no":16577815,"title":"[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기","type":"REPLAY","cat":"talk","pub":1796762131951,"open":null,"dur":29609},
     {"no":16558807,"title":"기분탓인데기분탓인가?기분 아 기분탓게임","type":"REPLAY","cat":"talk","pub":1796660092495,"open":null,"dur":18366},
@@ -4926,6 +4928,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16626117,"title":"이것은 나의 죽음에 관한 이야기다...","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797019633310,"open":null,"dur":39412},
     {"no":16609335,"title":"스텔 쫌보이드다아아아아아아악!!!!!!!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796930397671,"open":null,"dur":39961},
     {"no":16575528,"title":"흥얼흥얼광질타임","type":"REPLAY","cat":"마인크래프트","pub":1796750160375,"open":null,"dur":29272},
     {"no":16544046,"title":"레베루업","type":"REPLAY","cat":"리그 오브 레전드","pub":1796574292698,"open":null,"dur":26141},
@@ -5639,6 +5642,7 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
+    {"no":16624186,"title":"아무것도 기억나지 않는 청년","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797011239634,"open":null,"dur":24136},
     {"no":16553939,"title":"훈수해도모름","type":"REPLAY","cat":"전략적 팀 전투","pub":1796648769401,"open":null,"dur":14627},
     {"no":16540720,"title":"[광고] 쁘띠플래닛 타비선배와 부키와 함께 힐링하기!!!!","type":"REPLAY","cat":"쁘띠플래닛","pub":1796566377215,"open":null,"dur":15475},
     {"no":16522733,"title":"리~썰을 타비랑부키 와 함께!","type":"REPLAY","cat":"리썰 컴퍼니","pub":1796477135635,"open":null,"dur":12890},
@@ -6886,6 +6890,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16626228,"title":"여유생활(?) 즐기기 프로젝트 좀보이드, 근데 될까? 오늘 패치 됐는데","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797020476903,"open":null,"dur":43517},
     {"no":16609892,"title":"혼자가 아닌 좀보이드가 될거야 [멀드로에서 시작]","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796934270995,"open":null,"dur":43844},
     {"no":16571324,"title":"스텔마크 후열 드갖네에","type":"REPLAY","cat":"talk","pub":1796740559340,"open":null,"dur":23292},
     {"no":16538577,"title":"안냥 우중충한 하늘아","type":"REPLAY","cat":"talk","pub":1796560057452,"open":null,"dur":19286},
@@ -7598,6 +7603,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16625241,"title":"괴도 랑이 [로딩게임 + 스텔좀보이드]","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797015907264,"open":null,"dur":39121},
     {"no":16609658,"title":"스텔 좀보섭에 호랑이 등장!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796933278598,"open":null,"dur":31220},
     {"no":16581830,"title":"그건..","type":"REPLAY","cat":"talk","pub":1796836140112,"open":null,"dur":4093},
     {"no":16558511,"title":"요리랑 랑이랑 [고시원 공포겜 + 트럼본게임 + 유리옮기기, 명화그리기w.요리]","type":"REPLAY","cat":"종합 게임","pub":1796661267781,"open":null,"dur":34170},
@@ -7647,6 +7653,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16627031,"title":"인형뽑기 까자!!!!!!!!!!!!!","type":"REPLAY","cat":"종합 게임","pub":1797027275727,"open":null,"dur":36148},
     {"no":16610453,"title":"스텔 좀보이드로 까자!!!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796940761885,"open":null,"dur":35514},
     {"no":16591999,"title":"크헉 수요일?!!","type":"REPLAY","cat":"리그 오브 레전드","pub":1796837728154,"open":null,"dur":19765},
     {"no":16562320,"title":"새벽..... 하나요","type":"REPLAY","cat":"마인크래프트","pub":1796681072412,"open":null,"dur":35321},
@@ -7703,7 +7710,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
-    {"no":16617137,"title":"개쫄보의 스텔 좀보이드 도전기","type":"REPLAY","cat":"talk","pub":1796994401292,"open":null,"dur":17418},
+    {"no":16617137,"title":"개쫄보의 스텔 좀보이드 도전기","type":"REPLAY","cat":"talk","pub":1796994401292,"open":null,"dur":17416},
     {"no":16584849,"title":"내가 주인님이라닛.. [친구모아 아일랜드]","type":"REPLAY","cat":"talk","pub":1796821569992,"open":null,"dur":19280},
     {"no":16571296,"title":"내가 왜 정실을 구하려고 했을까 [점프 킹 + 언패킹]","type":"REPLAY","cat":"talk","pub":1796742247212,"open":null,"dur":25252},
     {"no":16537564,"title":"내가 똑똑이라고? [iq 테스트 + 스텔 마크]","type":"REPLAY","cat":"talk","pub":1796557804596,"open":null,"dur":17242},
