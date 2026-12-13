@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797135896067,
+ "updatedAt": 1797149815888,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -7727,6 +7727,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
+    {"no":16642638,"title":"오늘 나 조금 나른할지도...? [프로젝트 좀보이드]","type":"REPLAY","cat":"talk","pub":1797146651034,"open":null,"dur":28493},
     {"no":16617137,"title":"개쫄보의 스텔 좀보이드 도전기","type":"REPLAY","cat":"talk","pub":1796994401292,"open":null,"dur":17416},
     {"no":16584849,"title":"내가 주인님이라닛.. [친구모아 아일랜드]","type":"REPLAY","cat":"talk","pub":1796821569992,"open":null,"dur":19280},
     {"no":16571296,"title":"내가 왜 정실을 구하려고 했을까 [점프 킹 + 언패킹]","type":"REPLAY","cat":"talk","pub":1796742247212,"open":null,"dur":25252},
