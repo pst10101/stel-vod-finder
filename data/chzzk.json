@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797197525561,
+ "updatedAt": 1797256937909,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1473,6 +1473,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16663562,"title":"실버 팰리스!","type":"REPLAY","cat":"실버 팰리스","pub":1797233300677,"open":null,"dur":16127},
     {"no":16655620,"title":"아쉽고 또 아쉽군요...","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797175471062,"open":null,"dur":18985},
     {"no":16642891,"title":"좀보이드가 질리는 방법 : 질릴 때 까지 한다.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797103320218,"open":null,"dur":28017},
     {"no":16632138,"title":"좀보이드가 질리는 방법 : 질릴 때 까지 한다.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797068864094,"open":null,"dur":11527},
@@ -3432,6 +3433,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16666974,"title":"짱귀여운 바텐더눈나랑 술게임하기","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797250777288,"open":null,"dur":2736},
     {"no":16656413,"title":"멤버..아차차 좀비 줄빠따치러 왔습니다✨야라라라 커버 많관뿌","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797177348554,"open":null,"dur":19170},
     {"no":16625437,"title":"좀비세상에서 제일 유용한건 골프채일까 빠따일까 칼일까 후라이팬일까","type":"REPLAY","cat":"talk","pub":1797016019124,"open":null,"dur":22933},
     {"no":16609623,"title":"저 뉴비 아닌데요??뉴비아니에요진짜","type":"REPLAY","cat":"talk","pub":1796931849086,"open":null,"dur":30585},
@@ -7628,6 +7630,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16664992,"title":"오늘도 진득하게 취해보자","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797241684765,"open":null,"dur":13316},
     {"no":16655354,"title":"스텔 좀보이드 마지막날!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 나는 가스불꺼랑.","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797177821794,"open":null,"dur":29427},
     {"no":16642934,"title":"짬타이거","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797104255391,"open":null,"dur":29629},
     {"no":16625241,"title":"괴도 랑이 [로딩게임 + 스텔좀보이드]","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797015907264,"open":null,"dur":39121},
@@ -7680,7 +7683,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
-    {"no":16660303,"title":"뿌레디........","type":"REPLAY","cat":"프레디의 피자가게","pub":1797194841613,"open":null,"dur":34529},
+    {"no":16660303,"title":"뿌레디........","type":"REPLAY","cat":"프레디의 피자가게","pub":1797194841613,"open":null,"dur":34528},
     {"no":16643278,"title":"끝나지않는 나우로딩 . . . . . . . . .  . . . . .  . . . . . . . . .  . . . . .","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797105841015,"open":null,"dur":24400},
     {"no":16627031,"title":"인형뽑기 까자!!!!!!!!!!!!!","type":"REPLAY","cat":"종합 게임","pub":1797027275727,"open":null,"dur":36148},
     {"no":16610453,"title":"스텔 좀보이드로 까자!!!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796940761885,"open":null,"dur":35514},
