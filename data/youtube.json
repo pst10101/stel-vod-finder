@@ -1,8 +1,9 @@
 {
- "updatedAt": 1797256944335,
+ "updatedAt": 1797342932111,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"YbNaQJcJ5HY","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 6일 | 똥겜이네 이거!!!!! ( TFT )","pub":1797325200000,"liveStart":null,"liveEnd":null,"dur":18822,"titleDate":"2026-12-06","chapters":[]},
     {"id":"CG2UWjWJcGM","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 5일 | 우주를 들어라 고수달... ( W.이춘향, 김뿡, 삐부, 고수달 / 롤 합방 )","pub":1797238823000,"liveStart":null,"liveEnd":null,"dur":7603,"titleDate":"2026-12-05","chapters":[]},
     {"id":"ExyDclxtwqc","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 4일 | 에일리 언니 실물 보고 온 썰 ( 발로란트, 쁘띠플래닛, TCG 카드 샵 시뮬 )","pub":1797066026000,"liveStart":null,"liveEnd":null,"dur":43560,"titleDate":"2026-12-04","chapters":[]},
     {"id":"D9yRASZdGGU","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 2일 |  응원하지 말라고!!!! ( W. 쩡혁, 백곰파, 후추, 자몽뀨 /  TCG 카드 샵 시뮬, 롤체, 발로란트, 배그 )","pub":1796987825000,"liveStart":null,"liveEnd":null,"dur":49322,"titleDate":"2026-12-02","chapters":[[0,"시작"],[1920,"롤체"],[8940,"TCG 카드 샵 시뮬"],[32340,"배그"],[38880,"발로란트"]]},
@@ -2122,6 +2123,7 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"o1DnmVBve9k","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261212","pub":1797336785000,"liveStart":null,"liveEnd":null,"dur":39551,"titleDate":"2026-12-12","chapters":[[0,"시작"],[143,"등장"],[1450,"좀보이드 플레이"]]},
     {"id":"xAeM_xXykCg","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261211","pub":1797252282000,"liveStart":null,"liveEnd":null,"dur":38372,"titleDate":"2026-12-11","chapters":[[0,"시작"],[265,"등장"],[1530,"좀보이드 플레이"]]},
     {"id":"yZOaoaHWBrQ","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261210","pub":1797252045000,"liveStart":null,"liveEnd":null,"dur":45995,"titleDate":"2026-12-10","chapters":[[0,"시작"],[135,"등장"],[1260,"좀보이드 플레이"]]},
     {"id":"9yRDz2fcFqM","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"퓨키 가디스 샷 트릭 261209","pub":1797079509000,"liveStart":null,"liveEnd":null,"dur":17968,"titleDate":"2026-12-09","chapters":[[0,"시작"],[95,"등장"],[12420,"퓨키 가디스 샷 트릭 플레이"]]},
@@ -4914,6 +4916,8 @@
   },
   "@tabireplay": {
    "videos": [
+    {"id":"11TrA1HHXG0","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.14] 마크 공포 원블럭(w. 핑맨, 탬탬버린, 강소연, 아구이뽀) + 실버팰리스 찍먹","pub":1797325587000,"liveStart":null,"liveEnd":null,"dur":31093,"titleDate":"2026-12-14","chapters":[[0,"Loading"],[237,"Just Chatting"],[8209,"게임 시작 전 토크(w. 핑맨, 탬탬버린, 강소연, 아구이뽀)"],[10709,"마인크래프트 공포 원블럭(w. 핑맨, 탬탬버린, 강소연, 아구이뽀)"],[22322,"Just Chatting"],[28193,"실버팰리스"],[30941,"방종"]]},
+    {"id":"gvFYKakTKbw","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.13] 명조 4.0 공방 같이보기","pub":1797304959000,"liveStart":null,"liveEnd":null,"dur":10318,"titleDate":"2026-12-13","chapters":[[0,"Loading"],[251,"Just Chatting"],[3824,"명조 4.0 공방 같이보기"],[10074,"방종"]]},
     {"id":"_zM1UZl5z90","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.10] 스텔라이브 좀보이드 서버","pub":1797044952000,"liveStart":null,"liveEnd":null,"dur":39339,"titleDate":"2026-12-10","chapters":[[0,"Loading"],[311,"Just Chatting"],[1183,"스텔마크"],[5470,"스텔라이브 좀보이드"],[39239,"방종"]]},
     {"id":"0FZ8wo7eltc","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.09] 퓨키 가디스 샷 트릭 켠왕(※ 스포일러 포함) + 스텔마끼","pub":1797044897000,"liveStart":null,"liveEnd":null,"dur":27821,"titleDate":"2026-12-09","chapters":[[0,"Loading"],[229,"Just Chatting"],[3401,"퓨키 가디스 샷 트릭"],[19034,"스텔마크"],[27720,"방종"]]},
     {"id":"xO53EwLQbG8","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.04] 더빙게임 합방 전 저챗 + 후열 로블록스 + 덤스터 갱(w. 레나, 춘향, 티뭉)","pub":1796891737000,"liveStart":null,"liveEnd":null,"dur":16269,"titleDate":"2026-12-04","chapters":[[0,"Loading"],[215,"Just Chatting"],[5490,"더빙게임 합방 전 토크"],[5902,"후열 로블록스 (w. 레나, 춘향)"],[7480,"후열 덤스터 갱 (w. 레나, 춘향, 티뭉)"],[15830,"방종"]]},
@@ -6636,6 +6640,7 @@
   },
   "@rinreplay": {
    "videos": [
+    {"id":"K302GK47DNc","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/14 | 끝나지않는NowLoading ] - 린 다시보기","pub":1797300012000,"liveStart":null,"liveEnd":null,"dur":12726,"titleDate":"2026-12-14","chapters":[]},
     {"id":"zn-KqmzKY58","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/13 | 스텔 좀보이드 ] - 린 다시보기","pub":1797240604000,"liveStart":null,"liveEnd":null,"dur":14502,"titleDate":"2026-12-13","chapters":[]},
     {"id":"4HDmFrq-h6w","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/12 | 스텔 좀보이드 ] - 린 다시보기","pub":1797102112000,"liveStart":null,"liveEnd":null,"dur":17683,"titleDate":"2026-12-12","chapters":[]},
     {"id":"8GpbwCT5yb8","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/11 | 스텔 좀보이드 ] - 린 다시보기","pub":1797023469000,"liveStart":null,"liveEnd":null,"dur":24140,"titleDate":"2026-12-11","chapters":[]},
@@ -8578,6 +8583,10 @@
   },
   "@toareplay": {
    "videos": [
+    {"id":"SCykjXySp1w","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.11.05] 짧방 저챗","pub":1797342113000,"liveStart":null,"liveEnd":null,"dur":4401,"titleDate":"2026-11-05","chapters":[]},
+    {"id":"Ckn76oVtGoA","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.11.1] 그림자 복도","pub":1797341195000,"liveStart":null,"liveEnd":null,"dur":29656,"titleDate":"2026-11-01","chapters":[]},
+    {"id":"BPuG4PydDr4","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.10.31] 어비스 할로윈 합방 ! 마리오파티 + 머신파티","pub":1797339592000,"liveStart":null,"liveEnd":null,"dur":30436,"titleDate":"2026-10-31","chapters":[]},
+    {"id":"yNUGqOnaqac","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.10.30] 증바람 !","pub":1797330316000,"liveStart":null,"liveEnd":null,"dur":10963,"titleDate":"2026-10-30","chapters":[]},
     {"id":"lqU3RW6O5kM","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.10.29] 8번 출구 + 수박게임","pub":1795763544000,"liveStart":null,"liveEnd":null,"dur":21525,"titleDate":"2026-10-29","chapters":[]},
     {"id":"5VpqBNXJee4","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.10.28] 레이튼 + 첫 증바람","pub":1795763435000,"liveStart":null,"liveEnd":null,"dur":39577,"titleDate":"2026-10-28","chapters":[]},
     {"id":"vmKlokyQ8Dg","ch":"UCVtHg1HdM0QWInWH5QxUL3A","m":"toa","title":"[26.10.26] 항아리 게임 2","pub":1794041841000,"liveStart":null,"liveEnd":null,"dur":31785,"titleDate":"2026-10-26","chapters":[]},
@@ -8620,6 +8629,7 @@
   },
   "@hiyorireplay": {
    "videos": [
+    {"id":"e-b4kYMZ7z8","ch":"UCLqOqHMtSF4qV30nm2fQdYw","m":"hiyori","title":"이 전쟁을 끝내러 왔습니다.「동의게임 마지막 화」【Empty Gauge+이용약관에 동의하고 싶어 Ep.5(完)】[2026.11.3.]","pub":1797303778000,"liveStart":null,"liveEnd":null,"dur":22453,"titleDate":"2026-11-03","chapters":[]},
     {"id":"7dhvAdGaMX4","ch":"UCLqOqHMtSF4qV30nm2fQdYw","m":"hiyori","title":"메리얌..💛히요리×메리 합방【세계 게임전집 51+슈퍼버니맨+프랫폴+이용약관에 동의하고 싶어 Ep.4】[2026.11.1.]","pub":1796539724000,"liveStart":null,"liveEnd":null,"dur":32362,"titleDate":"2026-11-01","chapters":[]},
     {"id":"qPGLe9LwX10","ch":"UCLqOqHMtSF4qV30nm2fQdYw","m":"hiyori","title":"어비스 할로윈 단체 합방!!🎃【마리오파티 잼버리+머신파티+이용약관에 동의하고 싶어 Ep.3】[2026.10.31.]","pub":1796181492000,"liveStart":null,"liveEnd":null,"dur":36105,"titleDate":"2026-10-31","chapters":[]},
     {"id":"ivvOQsvPb1A","ch":"UCLqOqHMtSF4qV30nm2fQdYw","m":"hiyori","title":"첫 ASMR 방송에서 생긴 일😮【ASMR+우라야마+이용약관에 동의하고 싶어 Ep.2】[2026.10.30.]","pub":1795845089000,"liveStart":null,"liveEnd":null,"dur":23271,"titleDate":"2026-10-30","chapters":[]},
