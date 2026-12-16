@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797342924017,
+ "updatedAt": 1797409978989,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1815,6 +1815,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16688795,"title":"인생이참힘들지요그럴땐","type":"REPLAY","cat":"talk","pub":1797352525307,"open":null,"dur":21730},
     {"no":16672157,"title":"바람폈어?그럼죽어","type":"REPLAY","cat":"talk","pub":1797263953597,"open":null,"dur":19571},
     {"no":16642309,"title":"좀보섭에 최고의 도태 공주 강림","type":"REPLAY","cat":"talk","pub":1797100881814,"open":null,"dur":26990},
     {"no":16605375,"title":"외도마상 짓자","type":"REPLAY","cat":"마인크래프트","pub":1796916970486,"open":null,"dur":16296},
@@ -5665,6 +5666,7 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
+    {"no":16685244,"title":"블러디 포우킨 롤토체스","type":"REPLAY","cat":"전략적 팀 전투","pub":1797344845832,"open":null,"dur":16190},
     {"no":16673231,"title":"쿠리미 이가 터져 죽습니다","type":"REPLAY","cat":"talk","pub":1797266697065,"open":null,"dur":16913},
     {"no":16656675,"title":"우리는 살아남을거야","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797178000225,"open":null,"dur":18203},
     {"no":16640053,"title":"음~ 트ㅔㅔㅔ이를 마셔","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797093962498,"open":null,"dur":17679},
@@ -6300,7 +6302,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
-    {"no":16682751,"title":"장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)","type":"REPLAY","cat":"talk","pub":1797338289582,"open":null,"dur":19930},
+    {"no":16682751,"title":"장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)","type":"REPLAY","cat":"talk","pub":1797338289582,"open":null,"dur":19929},
     {"no":16652535,"title":"극악무도한 뭐시기","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797168489567,"open":null,"dur":15765},
     {"no":16639157,"title":"하루만 서포팅","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797091800902,"open":null,"dur":17940},
     {"no":16633120,"title":"아 졸려 [신의상 공개]","type":"REPLAY","cat":"talk","pub":1797073284487,"open":null,"dur":3577},
@@ -6920,6 +6922,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16691758,"title":"마르코프 찍먹 처음 뉴비이ㅣ이ㅣ- 등쟝","type":"REPLAY","cat":"마인크래프트","pub":1797366103739,"open":null,"dur":50837},
     {"no":16656976,"title":"난 아포칼립스가 좋아, 제발 들어가게해줘, 제발 총쏘게 해줘, 제발 칼질하게 해줘","type":"REPLAY","cat":"talk","pub":1797178608494,"open":null,"dur":13627},
     {"no":16639654,"title":"등산 합방 (w. 강지, 이춘향)","type":"REPLAY","cat":"talk","pub":1797092895323,"open":null,"dur":17593},
     {"no":16632342,"title":"메이플스토리 윈터 쇼케이스 같이 보려고 왔어요!! [드롭스도 열어드려요!] - vip 사우나도 사용하고 같이 봐요","type":"REPLAY","cat":"메이플스토리","pub":1797069818446,"open":null,"dur":12489},
@@ -7693,6 +7696,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16691902,"title":"좋은 새벽입니다.","type":"REPLAY","cat":"리그 오브 레전드","pub":1797367866311,"open":null,"dur":30794},
     {"no":16660303,"title":"뿌레디........","type":"REPLAY","cat":"프레디의 피자가게","pub":1797194841613,"open":null,"dur":34528},
     {"no":16643278,"title":"끝나지않는 나우로딩 . . . . . . . . .  . . . . .  . . . . . . . . .  . . . . .","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797105841015,"open":null,"dur":24400},
     {"no":16627031,"title":"인형뽑기 까자!!!!!!!!!!!!!","type":"REPLAY","cat":"종합 게임","pub":1797027275727,"open":null,"dur":36148},
@@ -7752,6 +7756,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
+    {"no":16689086,"title":"끝나지 않는 로딩 죽어보쟈","type":"REPLAY","cat":"talk","pub":1797355136372,"open":null,"dur":31242},
     {"no":16655473,"title":"스텔 좀보이드의 마지막 날!!","type":"REPLAY","cat":"talk","pub":1797176543201,"open":null,"dur":22638},
     {"no":16642638,"title":"오늘 나 조금 나른할지도...? [프로젝트 좀보이드]","type":"REPLAY","cat":"talk","pub":1797146651034,"open":null,"dur":28493},
     {"no":16617137,"title":"개쫄보의 스텔 좀보이드 도전기","type":"REPLAY","cat":"talk","pub":1796994401292,"open":null,"dur":17416},
