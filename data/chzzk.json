@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797512441712,
+ "updatedAt": 1797545023408,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -781,6 +781,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16719365,"title":"X스오 하세기","type":"REPLAY","cat":"talk","pub":1797520917192,"open":null,"dur":24109},
     {"no":16702736,"title":"롤 마이크 키기 ㅋㅌ","type":"REPLAY","cat":"talk","pub":1797433834849,"open":null,"dur":20531},
     {"no":16676480,"title":"오호이야","type":"REPLAY","cat":"talk","pub":1797285984576,"open":null,"dur":35709},
     {"no":16651005,"title":"유니 모닝  !!!! 리켑 ,,,, 보쟈 ,,, 아르냥아 ,,,,","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797163581307,"open":null,"dur":34669},
@@ -1818,6 +1819,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16720956,"title":"미워도 다시 한 번","type":"REPLAY","cat":"talk","pub":1797524335643,"open":null,"dur":17642},
     {"no":16688795,"title":"인생이참힘들지요그럴땐","type":"REPLAY","cat":"talk","pub":1797352525307,"open":null,"dur":21730},
     {"no":16672157,"title":"바람폈어?그럼죽어","type":"REPLAY","cat":"talk","pub":1797263953597,"open":null,"dur":19571},
     {"no":16642309,"title":"좀보섭에 최고의 도태 공주 강림","type":"REPLAY","cat":"talk","pub":1797100881814,"open":null,"dur":26990},
@@ -2643,6 +2645,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16716086,"title":"ㄴ냔얀야","type":"REPLAY","cat":"talk","pub":1797513717902,"open":null,"dur":26702},
     {"no":16698486,"title":"끝나지 않는 로딩,,","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797423318224,"open":null,"dur":17280},
     {"no":16679764,"title":"신작 로딩게임","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797323362059,"open":null,"dur":11290},
     {"no":16669517,"title":"야","type":"REPLAY","cat":"talk","pub":1797258452590,"open":null,"dur":24335},
@@ -3442,6 +3445,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16720782,"title":"7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)","type":"REPLAY","cat":"talk","pub":1797524038987,"open":null,"dur":23948},
     {"no":16703664,"title":"붕스 남은 앰포리어스 밀기","type":"REPLAY","cat":"붕괴: 스타레일","pub":1797435626453,"open":null,"dur":22609},
     {"no":16674441,"title":"간단자장가","type":"REPLAY","cat":"talk","pub":1797270534635,"open":null,"dur":19536},
     {"no":16666974,"title":"짱귀여운 바텐더눈나랑 술게임하기","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797250777288,"open":null,"dur":2736},
@@ -4175,6 +4179,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16723043,"title":"흑흑ㅎ긓ㄱ흑ㅎㄱ흑ㅎㄱ흑흑ㅎㄱ흑ㅎ 너무 슬퍼서 바스라진 따비에요..","type":"REPLAY","cat":"실버 팰리스","pub":1797530817667,"open":null,"dur":36197},
     {"no":16672850,"title":"실버팰리스 찍먹!","type":"REPLAY","cat":"실버 팰리스","pub":1797265623441,"open":null,"dur":31099},
     {"no":16654166,"title":"명조 공방 같이 보기 !","type":"REPLAY","cat":"talk","pub":1797172406634,"open":null,"dur":10313},
     {"no":16614495,"title":"오늘은 여로가 나온 지 2주년이 된 날입니댜","type":"REPLAY","cat":"talk","pub":1796980554543,"open":null,"dur":1397},
@@ -4954,6 +4959,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16721680,"title":"듀뿌키","type":"REPLAY","cat":"전략적 팀 전투","pub":1797526387851,"open":null,"dur":31526},
     {"no":16704742,"title":"뇌장착 여우신","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797438183350,"open":null,"dur":26251},
     {"no":16671061,"title":"롤체한판","type":"REPLAY","cat":"전략적 팀 전투","pub":1797261482552,"open":null,"dur":22280},
     {"no":16658796,"title":"롤체","type":"REPLAY","cat":"전략적 팀 전투","pub":1797184890772,"open":null,"dur":28433},
@@ -5672,6 +5678,7 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
+    {"no":16718134,"title":"증칼 조금만","type":"REPLAY","cat":"리그 오브 레전드","pub":1797518497309,"open":null,"dur":16869},
     {"no":16705989,"title":"증칼 조금만 w. 히요리","type":"REPLAY","cat":"리그 오브 레전드","pub":1797441866283,"open":null,"dur":14044},
     {"no":16685244,"title":"블러디 포우킨 롤토체스","type":"REPLAY","cat":"전략적 팀 전투","pub":1797344845832,"open":null,"dur":16190},
     {"no":16673231,"title":"쿠리미 이가 터져 죽습니다","type":"REPLAY","cat":"talk","pub":1797266697065,"open":null,"dur":16913},
@@ -6309,6 +6316,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16717079,"title":"마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797516866000,"open":null,"dur":21547},
     {"no":16682751,"title":"장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)","type":"REPLAY","cat":"talk","pub":1797338289582,"open":null,"dur":19929},
     {"no":16652535,"title":"극악무도한 뭐시기","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797168489567,"open":null,"dur":15765},
     {"no":16639157,"title":"하루만 서포팅","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797091800902,"open":null,"dur":17940},
@@ -6929,6 +6937,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16722562,"title":"메이플 배쭈양 드가제","type":"REPLAY","cat":"메이플스토리","pub":1797529111571,"open":null,"dur":36328},
     {"no":16707956,"title":"마르코프로 후열","type":"REPLAY","cat":"마인크래프트","pub":1797452869313,"open":null,"dur":40356},
     {"no":16691758,"title":"마르코프 찍먹 처음 뉴비이ㅣ이ㅣ- 등쟝","type":"REPLAY","cat":"마인크래프트","pub":1797366103739,"open":null,"dur":50837},
     {"no":16656976,"title":"난 아포칼립스가 좋아, 제발 들어가게해줘, 제발 총쏘게 해줘, 제발 칼질하게 해줘","type":"REPLAY","cat":"talk","pub":1797178608494,"open":null,"dur":13627},
@@ -7603,6 +7612,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
+    {"no":16718587,"title":"재미써따","type":"REPLAY","cat":"talk","pub":1797519489815,"open":null,"dur":21717},
     {"no":16698854,"title":"오랜만에 스텔마꾸끼","type":"REPLAY","cat":"마인크래프트","pub":1797424606843,"open":null,"dur":22262},
     {"no":16669168,"title":"안냥하세요","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797257524336,"open":null,"dur":26420},
     {"no":16655915,"title":"스텔좀보 마지막날 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797176183839,"open":null,"dur":31079},
@@ -7706,6 +7716,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16724025,"title":"여섯잎클로버 찾을 수 있을지도...","type":"REPLAY","cat":"종합 게임","pub":1797535830558,"open":null,"dur":35448},
     {"no":16706422,"title":"「 증바람 」  (w. 린 선배)","type":"REPLAY","cat":"리그 오브 레전드","pub":1797443604981,"open":null,"dur":22548},
     {"no":16691902,"title":"좋은 새벽입니다.","type":"REPLAY","cat":"리그 오브 레전드","pub":1797367866311,"open":null,"dur":30794},
     {"no":16660303,"title":"뿌레디........","type":"REPLAY","cat":"프레디의 피자가게","pub":1797194841613,"open":null,"dur":34528},
