@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797571255243,
+ "updatedAt": 1797597798036,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -6316,6 +6316,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16728950,"title":"오늘은 낮방이야~","type":"REPLAY","cat":"talk","pub":1797586013264,"open":null,"dur":13932},
     {"no":16717079,"title":"마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797516866000,"open":null,"dur":21547},
     {"no":16682751,"title":"장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)","type":"REPLAY","cat":"talk","pub":1797338289582,"open":null,"dur":19929},
     {"no":16652535,"title":"극악무도한 뭐시기","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797168489567,"open":null,"dur":15765},

@@ -1,8 +1,9 @@
 {
- "updatedAt": 1797571261572,
+ "updatedAt": 1797597804241,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"MOAr760yL38","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 9일 | 이게 팀이야? ㅋㅋㅋㅋㅋ ( 발로란트 연말 파티 )","pub":1797592409000,"liveStart":null,"liveEnd":null,"dur":17171,"titleDate":"2026-12-09","chapters":[]},
     {"id":"YbNaQJcJ5HY","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 6일 | 똥겜이네 이거!!!!! ( TFT )","pub":1797325200000,"liveStart":null,"liveEnd":null,"dur":18822,"titleDate":"2026-12-06","chapters":[]},
     {"id":"CG2UWjWJcGM","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 5일 | 우주를 들어라 고수달... ( W.이춘향, 김뿡, 삐부, 고수달 / 롤 합방 )","pub":1797238823000,"liveStart":null,"liveEnd":null,"dur":7603,"titleDate":"2026-12-05","chapters":[]},
     {"id":"ExyDclxtwqc","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 4일 | 에일리 언니 실물 보고 온 썰 ( 발로란트, 쁘띠플래닛, TCG 카드 샵 시뮬 )","pub":1797066026000,"liveStart":null,"liveEnd":null,"dur":43560,"titleDate":"2026-12-04","chapters":[]},
@@ -2127,6 +2128,7 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"_LjuDMboChI","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"실버 팰리스 261214","pub":1797586454000,"liveStart":null,"liveEnd":null,"dur":16131,"titleDate":"2026-12-14","chapters":[[0,"시작"],[241,"등장"],[600,"실버 팰리스 플레이"]]},
     {"id":"gNDE5iSS6r0","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261213","pub":1797421780000,"liveStart":null,"liveEnd":null,"dur":18989,"titleDate":"2026-12-13","chapters":[[0,"시작"],[142,"등장"],[595,"좀보이드 플레이"]]},
     {"id":"o1DnmVBve9k","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261212","pub":1797336785000,"liveStart":null,"liveEnd":null,"dur":39551,"titleDate":"2026-12-12","chapters":[[0,"시작"],[143,"등장"],[1450,"좀보이드 플레이"]]},
     {"id":"xAeM_xXykCg","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261211","pub":1797252282000,"liveStart":null,"liveEnd":null,"dur":38372,"titleDate":"2026-12-11","chapters":[[0,"시작"],[265,"등장"],[1530,"좀보이드 플레이"]]},
@@ -5933,6 +5935,7 @@
   },
   "@shibukireplay": {
    "videos": [
+    {"id":"SkjZW8WCuU8","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"제발 차단만은 하지 말아줘 후야야 [스텔 좀보이드#4+롤토체스][2026.12.14]","pub":1797596863000,"liveStart":null,"liveEnd":null,"dur":28121,"titleDate":"2026-12-14","chapters":[[0,"저스트 채팅"],[4658,"스텔라이브 좀보이드#4"],[18449,"롤체"]]},
     {"id":"YegJ2jr-l94","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"후배들이 자꾸 우울하게 만들어요 살려주세요 [스텔 좀보이드#3][2026.12.12]","pub":1797496842000,"liveStart":null,"liveEnd":null,"dur":30462,"titleDate":"2026-12-12","chapters":[[0,"저스트 채팅"],[2365,"스텔라이브 좀보이드#3"]]},
     {"id":"QIxLoUga5aQ","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"생존 아포칼립스 전문 스트리머의 좀비 학살기 [스텔 좀보이드#2][2026.12.11]","pub":1797348381000,"liveStart":null,"liveEnd":null,"dur":39176,"titleDate":"2026-12-11","chapters":[[0,"저스트 채팅"],[2027,"스텔라이브 좀보이드#2"]]},
     {"id":"eL3S7yqDYZ4","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"이것은 당신의 죽음에 관한 이야기이다 [스텔 좀보이드#1][2026.12.10]","pub":1797239152000,"liveStart":null,"liveEnd":null,"dur":39716,"titleDate":"2026-12-10","chapters":[[0,"저스트 채팅"],[2711,"스텔라이브 좀보이드#1"]]},
@@ -7912,6 +7915,7 @@
   },
   "@rikoreplay": {
    "videos": [
+    {"id":"-KFJalmXlWM","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"숨겨주려는 거 맞지? [MECCHA HORROR & 갈틱폰 (w. 타비, 리제, 린, 토아, 히요리) / 메이플스토리] [2026.12.17]","pub":1797593398000,"liveStart":null,"liveEnd":null,"dur":36042,"titleDate":"2026-12-17","chapters":[[0,"용사 등장!"],[915,"메이플스토리"],[9155,"MECCHA HORROR (w. 타비, 리제, 린, 토아, 히요리)"],[18142,"갈틱폰 (w. 타비, 리제, 린, 토아, 히요리)"],[22385,"메이플스토리 2부"],[35814,"토크"]]},
     {"id":"-a5A75HL7tg","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"사장님이 주말에 등산 했으니 오늘은 내려간대요 [프랫폴 (w.강지,이춘향,남봉) / 마르코프 서버] [2026.12.16]","pub":1797561301000,"liveStart":null,"liveEnd":null,"dur":29810,"titleDate":"2026-12-16","chapters":[[0,"용사 등장!"],[2945,"합방 시작 + 프랫폴 (w.강지, 이춘향, 남봉)"],[10074,"마르코프 서버"],[29556,"토크"]]},
     {"id":"fNKYj4J7CfI","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"리코도 이해하는 메이플 직업추천 [메이플스토리 / 마르코프 서버] [2026.12.15]","pub":1797410119000,"liveStart":null,"liveEnd":null,"dur":49160,"titleDate":"2026-12-15","chapters":[[0,"용사 등장!"],[3909,"메이플스토리"],[7201,"킹설아님과 디코"],[14306,"마르코프 서버"],[48806,"토크"]]},
     {"id":"AfY-XZOmDTk","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"갈 땐 다 같이 가는 거야 [스텔라이브 좀보이드 서버 / 스텔 마크 서버] [2026.12.13]","pub":1797256736000,"liveStart":null,"liveEnd":null,"dur":12682,"titleDate":"2026-12-13","chapters":[[0,"용사 등장!"],[798,"스텔라이브 좀보이드 서버"],[9274,"스텔라이브 마크 서버"],[12383,"토크"]]},
