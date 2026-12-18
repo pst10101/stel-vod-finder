@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797545031017,
+ "updatedAt": 1797571261572,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -1558,6 +1558,10 @@
   },
   "@Yunireplay": {
    "videos": [
+    {"id":"y3AgAS1gzSo","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"카페 탐방 + 이브 [2026.12.08]","pub":1797566408000,"liveStart":null,"liveEnd":null,"dur":23263,"titleDate":"2026-12-08","chapters":[]},
+    {"id":"v1najsWf17g","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"IQ 테스트 + 뱀서 + 롤, 롤체 [2026.12.07]","pub":1797566127000,"liveStart":null,"liveEnd":null,"dur":27334,"titleDate":"2026-12-07","chapters":[]},
+    {"id":"i88rdEHIIyI","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"유니모닝 + 세계 게임전집51 w.랑 [2026.12.06]","pub":1797565828000,"liveStart":null,"liveEnd":null,"dur":41355,"titleDate":"2026-12-06","chapters":[]},
+    {"id":"RZ7-uI6gSAc","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"유튜버 카드 뽑기 + Haishin [2026.12.03]","pub":1797565511000,"liveStart":null,"liveEnd":null,"dur":17314,"titleDate":"2026-12-03","chapters":[]},
     {"id":"WWQg-wu9Kf8","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"포트나이트 + 공겜(고시원) + 스텔마크 [2026.12.02]","pub":1796288130000,"liveStart":null,"liveEnd":null,"dur":29881,"titleDate":"2026-12-02","chapters":[]},
     {"id":"1fnvcqVPvZs","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"공겜(Metro Anomaly) + 동방홍마향 + 오버워치 [2026.11.30]","pub":1796287828000,"liveStart":null,"liveEnd":null,"dur":25962,"titleDate":"2026-11-30","chapters":[]},
     {"id":"A4VQBW5fqT4","ch":"UCUj4JItmvebxPBfmGcJHsNQ","m":"yuni","title":"야식 월드컵 + 유니 모닝 + 스텔 마크 [2026.11.29]","pub":1796287508000,"liveStart":null,"liveEnd":null,"dur":37858,"titleDate":"2026-11-29","chapters":[]},
@@ -7908,6 +7912,7 @@
   },
   "@rikoreplay": {
    "videos": [
+    {"id":"-a5A75HL7tg","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"사장님이 주말에 등산 했으니 오늘은 내려간대요 [프랫폴 (w.강지,이춘향,남봉) / 마르코프 서버] [2026.12.16]","pub":1797561301000,"liveStart":null,"liveEnd":null,"dur":29810,"titleDate":"2026-12-16","chapters":[[0,"용사 등장!"],[2945,"합방 시작 + 프랫폴 (w.강지, 이춘향, 남봉)"],[10074,"마르코프 서버"],[29556,"토크"]]},
     {"id":"fNKYj4J7CfI","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"리코도 이해하는 메이플 직업추천 [메이플스토리 / 마르코프 서버] [2026.12.15]","pub":1797410119000,"liveStart":null,"liveEnd":null,"dur":49160,"titleDate":"2026-12-15","chapters":[[0,"용사 등장!"],[3909,"메이플스토리"],[7201,"킹설아님과 디코"],[14306,"마르코프 서버"],[48806,"토크"]]},
     {"id":"AfY-XZOmDTk","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"갈 땐 다 같이 가는 거야 [스텔라이브 좀보이드 서버 / 스텔 마크 서버] [2026.12.13]","pub":1797256736000,"liveStart":null,"liveEnd":null,"dur":12682,"titleDate":"2026-12-13","chapters":[[0,"용사 등장!"],[798,"스텔라이브 좀보이드 서버"],[9274,"스텔라이브 마크 서버"],[12383,"토크"]]},
     {"id":"ec8Wy2Jz64E","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"주말에 사장님과의 즐거운 등산 [피크 (w. 강지, 이춘향) / 메이플스토리 쇼케이스 같이보기] [2026.12.12]","pub":1797156490000,"liveStart":null,"liveEnd":null,"dur":29790,"titleDate":"2026-12-12","chapters":[[0,"용사 등장!"],[1348,"메이플스토리 쇼케이스 같이보기"],[14019,"피크 (w.강지, 이춘향)"],[29481,"토크"]]},
