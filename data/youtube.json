@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797597804241,
+ "updatedAt": 1797631115830,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2434,6 +2434,7 @@
   },
   "@hinareplay": {
    "videos": [
+    {"id":"lqr7agOjT-o","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"미워도 다시 한 번 [26. 12.17]","pub":1797601720000,"liveStart":null,"liveEnd":null,"dur":17646,"titleDate":"2026-12-17","chapters":[]},
     {"id":"edJwxneuYGA","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"인생이참힘들지요그럴땐 [26. 12.15]","pub":1797442989000,"liveStart":null,"liveEnd":null,"dur":21308,"titleDate":"2026-12-15","chapters":[]},
     {"id":"Ma_hTw3Ez6g","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"바람폈어?그럼죽어 [26. 12.14]","pub":1797387521000,"liveStart":null,"liveEnd":null,"dur":16845,"titleDate":"2026-12-14","chapters":[]},
     {"id":"GPYlEv7uMb0","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"바보협회 공식 BGM 1시간 반복 재생","pub":1797348650000,"liveStart":null,"liveEnd":null,"dur":3691,"titleDate":null,"chapters":[]},
@@ -5935,6 +5936,7 @@
   },
   "@shibukireplay": {
    "videos": [
+    {"id":"gNZoeQ10JVU","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"게임을 하려는데 로딩이 안끝나요ㅠㅠ [끝나지않는NowLoading+롤+롤토체스][2026.12.14]","pub":1797616169000,"liveStart":null,"liveEnd":null,"dur":22048,"titleDate":"2026-12-14","chapters":[[0,"저스트 채팅"],[3227,"로딩게임"],[17146,"롤"],[19304,"롤체"]]},
     {"id":"SkjZW8WCuU8","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"제발 차단만은 하지 말아줘 후야야 [스텔 좀보이드#4+롤토체스][2026.12.14]","pub":1797596863000,"liveStart":null,"liveEnd":null,"dur":28121,"titleDate":"2026-12-14","chapters":[[0,"저스트 채팅"],[4658,"스텔라이브 좀보이드#4"],[18449,"롤체"]]},
     {"id":"YegJ2jr-l94","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"후배들이 자꾸 우울하게 만들어요 살려주세요 [스텔 좀보이드#3][2026.12.12]","pub":1797496842000,"liveStart":null,"liveEnd":null,"dur":30462,"titleDate":"2026-12-12","chapters":[[0,"저스트 채팅"],[2365,"스텔라이브 좀보이드#3"]]},
     {"id":"QIxLoUga5aQ","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"생존 아포칼립스 전문 스트리머의 좀비 학살기 [스텔 좀보이드#2][2026.12.11]","pub":1797348381000,"liveStart":null,"liveEnd":null,"dur":39176,"titleDate":"2026-12-11","chapters":[[0,"저스트 채팅"],[2027,"스텔라이브 좀보이드#2"]]},
@@ -7265,6 +7267,7 @@
   },
   "@nana_replay": {
    "videos": [
+    {"id":"2ZBjV_C-n1I","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/18 ] 진짜 운 디지게 없어서 너무 속상해애애애애애애애ㅐ! [포지택스 / 에이징커브 진단] | 나나 다시보기","pub":1797606026000,"liveStart":null,"liveEnd":null,"dur":13936,"titleDate":"2026-12-18","chapters":[]},
     {"id":"Yb4PO5MnzbE","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/17 ] 정말 이렇게까지 해ㅐ야겠어...? [마법소녀의 마녀재판 #10~완] | 나나 다시보기","pub":1797522948000,"liveStart":null,"liveEnd":null,"dur":21552,"titleDate":"2026-12-17","chapters":[]},
     {"id":"IUJ8NcIQBkk","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/15 ] 영국 영어! 인도 영어! 특강 받았습니다! (w. 장마군, 티뭉, 린) [토크 / 오버워치 / 장마군님 영어특강!] | 나나 다시보기","pub":1797350410000,"liveStart":null,"liveEnd":null,"dur":19934,"titleDate":"2026-12-15","chapters":[]},
     {"id":"O6fcFGA_Krw","ch":"UCmmzr9DL0_t5ui1TAZjv-nA","m":"nana","title":"[ 2026/12/13 ] 사랑은 아름답다. [마법소녀의 마법재판 #9] | 나나 다시보기","pub":1797192028000,"liveStart":null,"liveEnd":null,"dur":15770,"titleDate":"2026-12-13","chapters":[]},
