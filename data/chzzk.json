@@ -1,10 +1,10 @@
 {
- "updatedAt": 1797699793077,
+ "updatedAt": 1797715013588,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
    "videos": [
-    {"no":16752166,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"파티 애니멀즈","pub":1797693813472,"open":null,"dur":28229},
+    {"no":16752166,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"파티 애니멀즈","pub":1797693813472,"open":null,"dur":28227},
     {"no":16738068,"title":"피크! feat.에일리 쩡혁 ( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1797614568958,"open":null,"dur":32604},
     {"no":16702103,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"talk","pub":1797432609645,"open":null,"dur":6676},
     {"no":16699300,"title":"( ܸ ⩌⩊⩌ ܸ )","type":"REPLAY","cat":"더브 나이트 라이브","pub":1797426032058,"open":null,"dur":17404},
@@ -7618,6 +7618,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
+    {"no":16756702,"title":"드디어 산나비 !!!!!!!!!","type":"REPLAY","cat":"산나비","pub":1797707028926,"open":null,"dur":41267},
     {"no":16718587,"title":"재미써따","type":"REPLAY","cat":"talk","pub":1797519489815,"open":null,"dur":21717},
     {"no":16698854,"title":"오랜만에 스텔마꾸끼","type":"REPLAY","cat":"마인크래프트","pub":1797424606843,"open":null,"dur":22262},
     {"no":16669168,"title":"안냥하세요","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797257524336,"open":null,"dur":26420},
@@ -7723,6 +7724,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16757741,"title":"크 헉","type":"REPLAY","cat":"리그 오브 레전드","pub":1797712554526,"open":null,"dur":33791},
     {"no":16724025,"title":"여섯잎클로버 찾을 수 있을지도...","type":"REPLAY","cat":"종합 게임","pub":1797535830558,"open":null,"dur":35447},
     {"no":16706422,"title":"「 증바람 」  (w. 린 선배)","type":"REPLAY","cat":"리그 오브 레전드","pub":1797443604981,"open":null,"dur":22548},
     {"no":16691902,"title":"좋은 새벽입니다.","type":"REPLAY","cat":"리그 오브 레전드","pub":1797367866311,"open":null,"dur":30794},
@@ -7785,7 +7787,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
-    {"no":16750373,"title":"마이리틀퍼피 울 일이 있네?","type":"REPLAY","cat":"talk","pub":1797692644116,"open":null,"dur":23118},
+    {"no":16750373,"title":"마이리틀퍼피 울 일이 있네?","type":"REPLAY","cat":"talk","pub":1797692644116,"open":null,"dur":23117},
     {"no":16736325,"title":"벌써 두 달차라니!! [퓨키 가디스 샷 트릭]","type":"REPLAY","cat":"talk","pub":1797611973490,"open":null,"dur":29254},
     {"no":16700524,"title":"커버곡 공개 + 놀면서 하는 노래뱅","type":"REPLAY","cat":"talk","pub":1797430211257,"open":null,"dur":19277},
     {"no":16689086,"title":"끝나지 않는 로딩 죽어보쟈","type":"REPLAY","cat":"talk","pub":1797355136372,"open":null,"dur":31242},
