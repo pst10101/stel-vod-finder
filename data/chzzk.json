@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797831527906,
+ "updatedAt": 1797866217895,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -783,6 +783,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16783467,"title":"우리는우리","type":"REPLAY","cat":"talk","pub":1797864013277,"open":null,"dur":26966},
     {"no":16719365,"title":"X스오 하세기","type":"REPLAY","cat":"talk","pub":1797520917192,"open":null,"dur":24109},
     {"no":16702736,"title":"롤 마이크 키기 ㅋㅌ","type":"REPLAY","cat":"talk","pub":1797433834849,"open":null,"dur":20531},
     {"no":16676480,"title":"오호이야","type":"REPLAY","cat":"talk","pub":1797285984576,"open":null,"dur":35709},
@@ -2648,6 +2649,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16781016,"title":"호앵","type":"REPLAY","cat":"talk","pub":1797857086675,"open":null,"dur":18073},
     {"no":16732593,"title":"미야옹","type":"REPLAY","cat":"talk","pub":1797601810988,"open":null,"dur":21477},
     {"no":16716086,"title":"ㄴ냔얀야","type":"REPLAY","cat":"talk","pub":1797513717902,"open":null,"dur":26702},
     {"no":16698486,"title":"끝나지 않는 로딩,,","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797423318224,"open":null,"dur":17280},
@@ -4183,6 +4185,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16778353,"title":"✨STELLIVE - FANFARE!✨","type":"REPLAY","cat":"talk","pub":1797843586363,"open":null,"dur":683},
     {"no":16723043,"title":"흑흑ㅎ긓ㄱ흑ㅎㄱ흑ㅎㄱ흑흑ㅎㄱ흑ㅎ 너무 슬퍼서 바스라진 따비에요..","type":"REPLAY","cat":"실버 팰리스","pub":1797530817667,"open":null,"dur":36196},
     {"no":16672850,"title":"실버팰리스 찍먹!","type":"REPLAY","cat":"실버 팰리스","pub":1797265623441,"open":null,"dur":31099},
     {"no":16654166,"title":"명조 공방 같이 보기 !","type":"REPLAY","cat":"talk","pub":1797172406634,"open":null,"dur":10313},
@@ -6320,6 +6323,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16781721,"title":"1500피스 앨범커버 퍼즐","type":"REPLAY","cat":"퍼즐 투게더","pub":1797859337996,"open":null,"dur":22519},
     {"no":16728950,"title":"오늘은 낮방이야~","type":"REPLAY","cat":"talk","pub":1797586013264,"open":null,"dur":13932},
     {"no":16717079,"title":"마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797516866000,"open":null,"dur":21547},
     {"no":16682751,"title":"장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)","type":"REPLAY","cat":"talk","pub":1797338289582,"open":null,"dur":19929},
@@ -7668,6 +7672,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16779363,"title":"똔무쨔 💩🪠","type":"REPLAY","cat":"토일렛 8","pub":1797850687396,"open":null,"dur":10941},
     {"no":16746881,"title":"2026년 12월 18일 2부 J-POP 노래 월드컵!!!","type":"REPLAY","cat":"talk","pub":1797746896055,"open":null,"dur":36865},
     {"no":16741816,"title":"2026년 12월 18일 1부 J-POP 노래 월드컵!!!","type":"REPLAY","cat":"talk","pub":1797677450898,"open":null,"dur":61199},
     {"no":16700454,"title":"목 아끼기 챌린지 1일차 [돈스크림 + 스텔마크]","type":"REPLAY","cat":"talk","pub":1797429411277,"open":null,"dur":26249},
