@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797899636565,
+ "updatedAt": 1797947933011,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -2651,6 +2651,7 @@
   "mashiro": {
    "channelId": "4515b179f86b67b4981e16190817c580",
    "videos": [
+    {"no":16793021,"title":"뱀서 스텔라이브 버전 팬게임","type":"REPLAY","cat":"종합 게임","pub":1797927123352,"open":null,"dur":15007},
     {"no":16781016,"title":"호앵","type":"REPLAY","cat":"talk","pub":1797857086675,"open":null,"dur":18073},
     {"no":16732593,"title":"미야옹","type":"REPLAY","cat":"talk","pub":1797601810988,"open":null,"dur":21477},
     {"no":16716086,"title":"ㄴ냔얀야","type":"REPLAY","cat":"talk","pub":1797513717902,"open":null,"dur":26702},
@@ -6329,6 +6330,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
+    {"no":16795375,"title":"두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹","type":"REPLAY","cat":"실버 팰리스","pub":1797939875685,"open":null,"dur":20369},
     {"no":16781721,"title":"1500피스 앨범커버 퍼즐","type":"REPLAY","cat":"퍼즐 투게더","pub":1797859337996,"open":null,"dur":22518},
     {"no":16728950,"title":"오늘은 낮방이야~","type":"REPLAY","cat":"talk","pub":1797586013264,"open":null,"dur":13932},
     {"no":16717079,"title":"마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797516866000,"open":null,"dur":21547},
