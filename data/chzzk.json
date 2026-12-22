@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797947933011,
+ "updatedAt": 1797980706072,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1481,6 +1481,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16801984,"title":"매일김밥먹음☃️❄️","type":"REPLAY","cat":"talk","pub":1797957332665,"open":null,"dur":30418},
     {"no":16787779,"title":"김밥먹으면서 실버팰리스 메인스밀기☃️❄️","type":"REPLAY","cat":"실버 팰리스","pub":1797875275769,"open":null,"dur":26220},
     {"no":16733718,"title":"늙크크도 메이플 관광이 가능합니까","type":"REPLAY","cat":"메이플스토리","pub":1797604581218,"open":null,"dur":20173},
     {"no":16663562,"title":"실버 팰리스!","type":"REPLAY","cat":"실버 팰리스","pub":1797233300677,"open":null,"dur":16127},
@@ -1824,6 +1825,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16803020,"title":"메이플사변","type":"REPLAY","cat":"talk","pub":1797960397361,"open":null,"dur":20932},
     {"no":16784981,"title":"메이플 직업 고르기","type":"REPLAY","cat":"talk","pub":1797867207041,"open":null,"dur":27386},
     {"no":16720956,"title":"미워도 다시 한 번","type":"REPLAY","cat":"talk","pub":1797524335643,"open":null,"dur":17642},
     {"no":16688795,"title":"인생이참힘들지요그럴땐","type":"REPLAY","cat":"talk","pub":1797352525307,"open":null,"dur":21730},
@@ -3454,6 +3456,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
+    {"no":16802549,"title":"전전전전전 플레의 플레이","type":"REPLAY","cat":"전략적 팀 전투","pub":1797958998808,"open":null,"dur":26676},
     {"no":16786734,"title":"콘서트 준비 썰풀이, 후야님과 듀엣을 하게된 이유.??","type":"REPLAY","cat":"전략적 팀 전투","pub":1797871718195,"open":null,"dur":22829},
     {"no":16720782,"title":"7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)","type":"REPLAY","cat":"talk","pub":1797524038987,"open":null,"dur":23948},
     {"no":16703664,"title":"붕스 남은 앰포리어스 밀기","type":"REPLAY","cat":"붕괴: 스타레일","pub":1797435626453,"open":null,"dur":22609},
@@ -4189,6 +4192,7 @@
   "tabi": {
    "channelId": "a6c4ddb09cdb160478996007bff35296",
    "videos": [
+    {"no":16802385,"title":"빅 대 디","type":"REPLAY","cat":"talk","pub":1797958375772,"open":null,"dur":33699},
     {"no":16786431,"title":"✨쌀먹한 200으로 호영키우기 !✨","type":"REPLAY","cat":"메이플스토리","pub":1797870723613,"open":null,"dur":26741},
     {"no":16778353,"title":"✨STELLIVE - FANFARE!✨","type":"REPLAY","cat":"talk","pub":1797843586363,"open":null,"dur":683},
     {"no":16723043,"title":"흑흑ㅎ긓ㄱ흑ㅎㄱ흑ㅎㄱ흑흑ㅎㄱ흑ㅎ 너무 슬퍼서 바스라진 따비에요..","type":"REPLAY","cat":"실버 팰리스","pub":1797530817667,"open":null,"dur":36196},
@@ -4971,6 +4975,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16801486,"title":"오마오마갓","type":"REPLAY","cat":"이나리","pub":1797955982783,"open":null,"dur":29047},
     {"no":16788279,"title":"6석펫 만들기;;;;;;;;;;;;;;;;;;;;;;;;;;;","type":"REPLAY","cat":"메이플스토리","pub":1797877432951,"open":null,"dur":26237},
     {"no":16721680,"title":"듀뿌키","type":"REPLAY","cat":"전략적 팀 전투","pub":1797526387851,"open":null,"dur":31526},
     {"no":16704742,"title":"뇌장착 여우신","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797438183350,"open":null,"dur":26251},
@@ -5691,6 +5696,7 @@
   "rin": {
    "channelId": "516937b5f85cbf2249ce31b0ad046b0f",
    "videos": [
+    {"no":16802036,"title":"낮잠자고 코가 막혀도 쌀먹하는","type":"REPLAY","cat":"종합 게임","pub":1797957261360,"open":null,"dur":16233},
     {"no":16786180,"title":"오호호~ 메리크리스마스되기4일전~","type":"REPLAY","cat":"마인크래프트","pub":1797869934933,"open":null,"dur":15231},
     {"no":16718134,"title":"증칼 조금만","type":"REPLAY","cat":"리그 오브 레전드","pub":1797518497309,"open":null,"dur":16869},
     {"no":16705989,"title":"증칼 조금만 w. 히요리","type":"REPLAY","cat":"리그 오브 레전드","pub":1797441866283,"open":null,"dur":14044},
@@ -6330,7 +6336,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
-    {"no":16795375,"title":"두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹","type":"REPLAY","cat":"실버 팰리스","pub":1797939875685,"open":null,"dur":20369},
+    {"no":16795375,"title":"두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹","type":"REPLAY","cat":"실버 팰리스","pub":1797939875685,"open":null,"dur":20368},
     {"no":16781721,"title":"1500피스 앨범커버 퍼즐","type":"REPLAY","cat":"퍼즐 투게더","pub":1797859337996,"open":null,"dur":22518},
     {"no":16728950,"title":"오늘은 낮방이야~","type":"REPLAY","cat":"talk","pub":1797586013264,"open":null,"dur":13932},
     {"no":16717079,"title":"마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ","type":"REPLAY","cat":"마법소녀의 마녀재판","pub":1797516866000,"open":null,"dur":21547},
@@ -6954,6 +6960,7 @@
   "riko": {
    "channelId": "8fd39bb8de623317de90654718638b10",
    "videos": [
+    {"no":16802562,"title":"오랜만에 젠레스 스토리보기","type":"REPLAY","cat":"talk","pub":1797959128289,"open":null,"dur":32164},
     {"no":16788634,"title":"재획하러 다시왔어요","type":"REPLAY","cat":"메이플스토리","pub":1797879629030,"open":null,"dur":43064},
     {"no":16738336,"title":"도망 아닙니다. 동의합니다, 빨리 끝내고 메이플 재획 하겠습니다","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797616195927,"open":null,"dur":37592},
     {"no":16707956,"title":"마르코프로 후열","type":"REPLAY","cat":"마인크래프트","pub":1797452869313,"open":null,"dur":40356},
@@ -7630,14 +7637,15 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
+    {"no":16798310,"title":"아 아 아 + 청끼끼 + 협곡","type":"REPLAY","cat":"리그 오브 레전드","pub":1797948971723,"open":null,"dur":26121},
     {"no":16756702,"title":"드디어 산나비 !!!!!!!!!","type":"REPLAY","cat":"산나비","pub":1797707028926,"open":null,"dur":41266},
-    {"no":16718587,"title":"재미써따","type":"REPLAY","cat":"talk","pub":1797519489815,"open":null,"dur":21717},
-    {"no":16698854,"title":"오랜만에 스텔마꾸끼","type":"REPLAY","cat":"마인크래프트","pub":1797424606843,"open":null,"dur":22262},
-    {"no":16669168,"title":"안냥하세요","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797257524336,"open":null,"dur":26420},
-    {"no":16655915,"title":"스텔좀보 마지막날 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797176183839,"open":null,"dur":31079},
-    {"no":16639627,"title":"2부 스텔 좀보 가부쟈아","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797092770499,"open":null,"dur":18906},
-    {"no":16632273,"title":"끝나지 않는 . . .","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797069494757,"open":null,"dur":12920},
-    {"no":16604105,"title":"스텔 좀보 서버 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796914701241,"open":null,"dur":24960},
+    {"no":16718587,"title":"메챠 호러 합방 + 갈틱폰 w. 요리, 타비선배, 리제선배, 리코선배, 린선배","type":"REPLAY","cat":"talk","pub":1797519489815,"open":null,"dur":21717},
+    {"no":16698854,"title":"레이튼 증기와 신세계 1장 + 스텔마꾸끄","type":"REPLAY","cat":"마인크래프트","pub":1797424606843,"open":null,"dur":22262},
+    {"no":16669168,"title":"팜 술 vs 맛토아 ( 퓨키 가디스 샷 트릭 )","type":"REPLAY","cat":"퓨키 가디스 샷 트릭","pub":1797257524336,"open":null,"dur":26420},
+    {"no":16655915,"title":"로딩게임 클리어 + 스텔좀보 마지막날 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797176183839,"open":null,"dur":31079},
+    {"no":16639627,"title":"스텔 좀보 이틀차 !!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1797092770499,"open":null,"dur":18906},
+    {"no":16632273,"title":"끝나지 않는 . . . 로딩게임 !","type":"REPLAY","cat":"끝나지않는NowLoading","pub":1797069494757,"open":null,"dur":12920},
+    {"no":16604105,"title":"스텔 좀보 서버 1일차 !!!!","type":"REPLAY","cat":"프로젝트 좀보이드","pub":1796914701241,"open":null,"dur":24960},
     {"no":16560587,"title":"요리 ASMR 합방 후기 + 더빙게임 + 단풍치우는 게임","type":"REPLAY","cat":"리프 잇 얼론","pub":1796665832452,"open":null,"dur":30986},
     {"no":16521954,"title":"아이큐 테스트 + 버튜버 키우기","type":"REPLAY","cat":"종합 게임","pub":1796474686275,"open":null,"dur":20941},
     {"no":16488469,"title":"민초 먹어보기 + 스껄 !!!!!!","type":"REPLAY","cat":"스컬: 더 히어로 슬레이어","pub":1796303784846,"open":null,"dur":23587},
@@ -7681,6 +7689,7 @@
   "rang": {
    "channelId": "c657aa3592260a2b59669a72ec151936",
    "videos": [
+    {"no":16803810,"title":"부~자가 되어보자 [더 케빈 팩토리 + 카페탐방 + 치즈잡기게임 + 복권긁기게임]","type":"REPLAY","cat":"스크릿치 스크래치","pub":1797963944259,"open":null,"dur":25937},
     {"no":16779363,"title":"똔무쨔 💩🪠 [화장실 8번출구 + 똥피하기게임]","type":"REPLAY","cat":"토일렛 8","pub":1797850687396,"open":null,"dur":10941},
     {"no":16746881,"title":"2026년 12월 18일 2부 J-POP 노래 월드컵!!!","type":"REPLAY","cat":"talk","pub":1797746896055,"open":null,"dur":36865},
     {"no":16741816,"title":"2026년 12월 18일 1부 J-POP 노래 월드컵!!!","type":"REPLAY","cat":"talk","pub":1797677450898,"open":null,"dur":61199},
@@ -7738,6 +7747,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
+    {"no":16805413,"title":"바다로 가볼까나요","type":"REPLAY","cat":"우미가리","pub":1797976938737,"open":null,"dur":33196},
     {"no":16788729,"title":"동전소리가 좋네에....","type":"REPLAY","cat":"빌스 머스트 비 페이드","pub":1797880203633,"open":null,"dur":27040},
     {"no":16757741,"title":"크 헉","type":"REPLAY","cat":"리그 오브 레전드","pub":1797712554526,"open":null,"dur":33791},
     {"no":16724025,"title":"여섯잎클로버 찾을 수 있을지도...","type":"REPLAY","cat":"종합 게임","pub":1797535830558,"open":null,"dur":35447},
