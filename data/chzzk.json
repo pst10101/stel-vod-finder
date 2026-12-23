@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798033611961,
+ "updatedAt": 1798066531019,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1825,6 +1825,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16819868,"title":"크리스마스 이브에 안자는해둥이있나요 사변","type":"REPLAY","cat":"talk","pub":1798049833195,"open":null,"dur":419},
     {"no":16803020,"title":"메이플사변","type":"REPLAY","cat":"talk","pub":1797960397361,"open":null,"dur":20932},
     {"no":16784981,"title":"메이플 직업 고르기","type":"REPLAY","cat":"talk","pub":1797867207041,"open":null,"dur":27386},
     {"no":16720956,"title":"미워도 다시 한 번","type":"REPLAY","cat":"talk","pub":1797524335643,"open":null,"dur":17642},
