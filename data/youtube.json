@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798092121167,
+ "updatedAt": 1798120312597,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2130,6 +2130,8 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"m63Zbk3D9V4","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아, 메이플 스토리 261222","pub":1798117231000,"liveStart":null,"liveEnd":null,"dur":30420,"titleDate":"2026-12-22","chapters":[[0,"시작"],[220,"등장"],[3540,"아주르 프로밀리아 플레이"],[18380,"메이플 스토리 플레이"]]},
+    {"id":"qsvJKpwfYwY","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"콘서트 후기, 실버팰리스 261221","pub":1798109296000,"liveStart":null,"liveEnd":null,"dur":25420,"titleDate":"2026-12-21","chapters":[[0,"시작"],[280,"등장"],[11070,"실버팰리스 플레이"]]},
     {"id":"l4F366tkqtg","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"메이플 스토리 261218","pub":1797987639000,"liveStart":null,"liveEnd":null,"dur":19972,"titleDate":"2026-12-18","chapters":[[0,"시작"],[275,"등장"],[1780,"메이플 스토리 플레이"]]},
     {"id":"_LjuDMboChI","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"실버 팰리스 261214","pub":1797586454000,"liveStart":null,"liveEnd":null,"dur":16131,"titleDate":"2026-12-14","chapters":[[0,"시작"],[241,"등장"],[600,"실버 팰리스 플레이"]]},
     {"id":"gNDE5iSS6r0","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"좀보이드 261213","pub":1797421780000,"liveStart":null,"liveEnd":null,"dur":18989,"titleDate":"2026-12-13","chapters":[[0,"시작"],[142,"등장"],[595,"좀보이드 플레이"]]},
