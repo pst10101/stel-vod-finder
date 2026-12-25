@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798178300922,
+ "updatedAt": 1798206267339,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -4983,6 +4983,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16843486,"title":"2026년 12월 24일 2부 크리스마스 스텔합방 대기방","type":"REPLAY","cat":"점프 킹","pub":1798198288132,"open":null,"dur":23085},
     {"no":16840314,"title":"2026년 12월 24일 1부 크리스마스 스텔합방 대기방","type":"REPLAY","cat":"점프 킹","pub":1798164936640,"open":null,"dur":61200},
     {"no":16801486,"title":"오마오마갓","type":"REPLAY","cat":"이나리","pub":1797955982783,"open":null,"dur":29047},
     {"no":16788279,"title":"6석펫 만들기;;;;;;;;;;;;;;;;;;;;;;;;;;;","type":"REPLAY","cat":"메이플스토리","pub":1797877432951,"open":null,"dur":26237},
