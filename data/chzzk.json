@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798152779485,
+ "updatedAt": 1798178300922,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -4983,6 +4983,7 @@
   "shibuki": {
    "channelId": "64d76089fba26b180d9c9e48a32600d9",
    "videos": [
+    {"no":16840314,"title":"2026년 12월 24일 1부 크리스마스 스텔합방 대기방","type":"REPLAY","cat":"점프 킹","pub":1798164936640,"open":null,"dur":61200},
     {"no":16801486,"title":"오마오마갓","type":"REPLAY","cat":"이나리","pub":1797955982783,"open":null,"dur":29047},
     {"no":16788279,"title":"6석펫 만들기;;;;;;;;;;;;;;;;;;;;;;;;;;;","type":"REPLAY","cat":"메이플스토리","pub":1797877432951,"open":null,"dur":26237},
     {"no":16721680,"title":"듀뿌키","type":"REPLAY","cat":"전략적 팀 전투","pub":1797526387851,"open":null,"dur":31526},
@@ -7761,7 +7762,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
-    {"no":16838619,"title":"메리크리스마스!!!!!","type":"REPLAY","cat":"리그 오브 레전드","pub":1798144176079,"open":null,"dur":31607},
+    {"no":16838619,"title":"메리크리스마스!!!!!","type":"REPLAY","cat":"리그 오브 레전드","pub":1798144176079,"open":null,"dur":31606},
     {"no":16805413,"title":"바다로 가볼까나요","type":"REPLAY","cat":"우미가리","pub":1797976938737,"open":null,"dur":33195},
     {"no":16788729,"title":"동전소리가 좋네에....","type":"REPLAY","cat":"빌스 머스트 비 페이드","pub":1797880203633,"open":null,"dur":27040},
     {"no":16757741,"title":"크 헉","type":"REPLAY","cat":"리그 오브 레전드","pub":1797712554526,"open":null,"dur":33791},
@@ -7826,7 +7827,7 @@
   "mary": {
    "channelId": "792acf9ca28b42918710327e14b06b68",
    "videos": [
-    {"no":16836734,"title":"메리메리 크리스마스 이브!! [리나메1 + 스텔 마크 + 증바람]","type":"REPLAY","cat":"talk","pub":1798136023272,"open":null,"dur":34998},
+    {"no":16836734,"title":"메리메리 크리스마스 이브!! [리나메1 + 스텔 마크 + 증바람]","type":"REPLAY","cat":"talk","pub":1798136023272,"open":null,"dur":34995},
     {"no":16787154,"title":"명조pv 월드컵 + 스텔 마끼끼!! 💛명조 커버곡 많관부!!💛","type":"REPLAY","cat":"talk","pub":1797873210143,"open":null,"dur":31018},
     {"no":16750373,"title":"마이리틀퍼피 울 일이 있네?","type":"REPLAY","cat":"talk","pub":1797692644116,"open":null,"dur":23117},
     {"no":16736325,"title":"벌써 두 달차라니!! [퓨키 가디스 샷 트릭]","type":"REPLAY","cat":"talk","pub":1797611973490,"open":null,"dur":29254},

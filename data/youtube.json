@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798152786402,
+ "updatedAt": 1798178307421,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2439,6 +2439,7 @@
   },
   "@hinareplay": {
    "videos": [
+    {"id":"p9JuKlipS6c","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"스텔라이브 오프 만남 사변 [26. 12.24]","pub":1798170202000,"liveStart":null,"liveEnd":null,"dur":13414,"titleDate":"2026-12-24","chapters":[]},
     {"id":"plE0WPs_acA","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"메이플사변 [26. 12.22]","pub":1798015241000,"liveStart":null,"liveEnd":null,"dur":20538,"titleDate":"2026-12-22","chapters":[]},
     {"id":"ne0kiK-kBfk","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"메이플 직업 고르기 [26. 12.21]","pub":1797916361000,"liveStart":null,"liveEnd":null,"dur":27390,"titleDate":"2026-12-21","chapters":[]},
     {"id":"lqr7agOjT-o","ch":"UCnnR7k28ItzN1GAYx2rQ1rw","m":"hina","title":"미워도 다시 한 번 [26. 12.17]","pub":1797601720000,"liveStart":null,"liveEnd":null,"dur":17646,"titleDate":"2026-12-17","chapters":[]},
@@ -6677,6 +6678,7 @@
   },
   "@rinreplay": {
    "videos": [
+    {"id":"eLUIa-fX8-4","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/22 | 스테리 서바이벌 ] - 린 다시보기","pub":1798153896000,"liveStart":null,"liveEnd":null,"dur":16237,"titleDate":"2026-12-22","chapters":[]},
     {"id":"hYLiV8mAScY","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/21 | 카페탐방 + 스텔마크 ] - 린 다시보기","pub":1797923933000,"liveStart":null,"liveEnd":null,"dur":14519,"titleDate":"2026-12-21","chapters":[]},
     {"id":"ZZPRtGs5Jqs","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/16 | 증칼 (W. 히요리) ] - 린 다시보기","pub":1797514206000,"liveStart":null,"liveEnd":null,"dur":13855,"titleDate":"2026-12-16","chapters":[]},
     {"id":"Hz9Ee0eMJz4","ch":"UCmw0eKk5uOv029SScRRRfqw","m":"rin","title":"[ 2026/12/15 | 영국영어 배우기 (W. 장마군, 티뭉, 나나) ] - 린 다시보기","pub":1797429149000,"liveStart":null,"liveEnd":null,"dur":16194,"titleDate":"2026-12-15","chapters":[]},
