@@ -1,8 +1,9 @@
 {
- "updatedAt": 1798264327751,
+ "updatedAt": 1798290022689,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"Dkh0-KKt73g","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 13일 | 로딩이 왜 안 돼!!!!!  ( 끝나지않는NowLoading )","pub":1798279660000,"liveStart":null,"liveEnd":null,"dur":29386,"titleDate":"2026-12-13","chapters":[]},
     {"id":"cUaJbEvCigU","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 12일 |  등산 프로게이머 정감자 ( W. 리코, 이춘향 / 롤체, 피크 )","pub":1798024549000,"liveStart":null,"liveEnd":null,"dur":28973,"titleDate":"2026-12-12","chapters":[[0,"시작"],[900,"롤체"],[13800,"피크"]]},
     {"id":"O5a1wi8efRc","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 10일 | 대회 중 나타난 특급 주령 ㅋㅋㅋ ( 발로란트 연말 파티 )","pub":1797843611000,"liveStart":null,"liveEnd":null,"dur":20446,"titleDate":"2026-12-10","chapters":[]},
     {"id":"MOAr760yL38","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 9일 | 이게 팀이야? ㅋㅋㅋㅋㅋ ( 발로란트 연말 파티 )","pub":1797592409000,"liveStart":null,"liveEnd":null,"dur":17171,"titleDate":"2026-12-09","chapters":[]},
@@ -2130,6 +2131,8 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"QTCxFR2L6Xo","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"뿡빵오락실, 콘서트 같이보기 261225","pub":1798290005000,"liveStart":null,"liveEnd":null,"dur":25841,"titleDate":"2026-12-25","chapters":[[0,"시작"],[183,"등장"],[1470,"뿡빵오락실 준비"],[2190,"뿡빵오락실 시작"],[16250,"콘서트 같이보기"]]},
+    {"id":"BOR1xTuMWaQ","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"저스트채팅, 메이플 스토리 261224","pub":1798282753000,"liveStart":null,"liveEnd":null,"dur":26943,"titleDate":"2026-12-24","chapters":[[0,"시작"],[173,"등장"],[10600,"메이플 스토리 플레이"]]},
     {"id":"m63Zbk3D9V4","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아, 메이플 스토리 261222","pub":1798117231000,"liveStart":null,"liveEnd":null,"dur":30420,"titleDate":"2026-12-22","chapters":[[0,"시작"],[220,"등장"],[3540,"아주르 프로밀리아 플레이"],[18380,"메이플 스토리 플레이"]]},
     {"id":"qsvJKpwfYwY","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"콘서트 후기, 실버팰리스 261221","pub":1798109296000,"liveStart":null,"liveEnd":null,"dur":25420,"titleDate":"2026-12-21","chapters":[[0,"시작"],[280,"등장"],[11070,"실버팰리스 플레이"]]},
     {"id":"l4F366tkqtg","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"메이플 스토리 261218","pub":1797987639000,"liveStart":null,"liveEnd":null,"dur":19972,"titleDate":"2026-12-18","chapters":[[0,"시작"],[275,"등장"],[1780,"메이플 스토리 플레이"]]},
@@ -3489,6 +3492,7 @@
   },
   "@mashiroreplay": {
    "videos": [
+    {"id":"y8yxk5pPq1c","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 24 클스마스 이브","pub":1798271634000,"liveStart":null,"liveEnd":null,"dur":25803,"titleDate":"2026-12-24","chapters":[]},
     {"id":"4eGVtvR6Ysc","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 18 열차 괴물 걸러내기 게임","pub":1797929789000,"liveStart":null,"liveEnd":null,"dur":21481,"titleDate":"2026-12-18","chapters":[]},
     {"id":"j6V7TvPiQoM","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 21 황무지 낚시겜 / 포켓몬 타입 검사","pub":1797929700000,"liveStart":null,"liveEnd":null,"dur":18076,"titleDate":"2026-12-21","chapters":[]},
     {"id":"nNa6oVlNnQg","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 22 스텔라이브 뱀서 팬게임 개잘만둠","pub":1797929010000,"liveStart":null,"liveEnd":null,"dur":15011,"titleDate":"2026-12-22","chapters":[]},
@@ -5957,6 +5961,7 @@
   },
   "@shibukireplay": {
    "videos": [
+    {"id":"CShabWdpcH0","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"귀가드릴 브레이크!! [카페탐방+스테리 서바이벌+이나리 데모][2026.12.22]","pub":1798286889000,"liveStart":null,"liveEnd":null,"dur":28794,"titleDate":"2026-12-22","chapters":[[0,"저스트 채팅"],[1509,"카페탐방"],[8860,"스테리 서바이벌/스텔 뱀서"],[19809,"이나리"]]},
     {"id":"xP9XM-A2YDs","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"운이 너무 좋아서 미안해 [카페탐방+메이플스토리][2026.12.21]","pub":1798128745000,"liveStart":null,"liveEnd":null,"dur":26020,"titleDate":"2026-12-21","chapters":[[0,"저스트 채팅"],[909,"카페탐방"],[6450,"메이플스토리"]]},
     {"id":"_GfuE4YlXEA","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"안녕하세요 듀쀼키에요 [크랙+메이플스토리+롤체][2026.12.17]","pub":1797851908000,"liveStart":null,"liveEnd":null,"dur":31202,"titleDate":"2026-12-17","chapters":[[0,"저스트 채팅/메이플 직업 정하기"],[3239,"크랙"],[9854,"메이플스토리"],[28583,"롤체"]]},
     {"id":"zm-jOIBtM7o","ch":"UCfoPMrULJvdKN8GlBZJwqHg","m":"shibuki","title":"미소녀랑 술 한잔 했습니다 [퓨키 가디스 샷 트릭][2026.12.15]","pub":1797688823000,"liveStart":null,"liveEnd":null,"dur":25992,"titleDate":"2026-12-15","chapters":[[0,"저스트 채팅"],[2890,"퓨키 가디스 샷 트릭"]]},

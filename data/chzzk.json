@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798264321932,
+ "updatedAt": 1798290011578,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1485,6 +1485,7 @@
   "huya": {
    "channelId": "36ddb9bb4f17593b60f1b63cec86611d",
    "videos": [
+    {"no":16862520,"title":"휴방이라서 메이플 할건데...☃️❄️","type":"REPLAY","cat":"메이플스토리","pub":1798276518082,"open":null,"dur":5856},
     {"no":16853684,"title":"🎅콘서트에 얼마나 예쁘게 나왔나 볼까~☃️❄️","type":"REPLAY","cat":"talk","pub":1798217289376,"open":null,"dur":25837},
     {"no":16832183,"title":"🎅자석펫 처음으로 도전해보기!☃️❄️","type":"REPLAY","cat":"메이플스토리","pub":1798125865520,"open":null,"dur":26939},
     {"no":16801984,"title":"매일김밥먹음☃️❄️","type":"REPLAY","cat":"talk","pub":1797957332665,"open":null,"dur":30418},
