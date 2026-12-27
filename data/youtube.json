@@ -1,8 +1,9 @@
 {
- "updatedAt": 1798350188659,
+ "updatedAt": 1798377286001,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
+    {"id":"-yhQIMkgbvs","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 15일 | 먹방 아니야... ( 묵사발 먹방, 롤체 )","pub":1798371295000,"liveStart":null,"liveEnd":null,"dur":27579,"titleDate":"2026-12-15","chapters":[[0,"시작"],[10500,"롤체"]]},
     {"id":"Dkh0-KKt73g","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 13일 | 로딩이 왜 안 돼!!!!!  ( 끝나지않는NowLoading )","pub":1798279660000,"liveStart":null,"liveEnd":null,"dur":29386,"titleDate":"2026-12-13","chapters":[]},
     {"id":"cUaJbEvCigU","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 12일 |  등산 프로게이머 정감자 ( W. 리코, 이춘향 / 롤체, 피크 )","pub":1798024549000,"liveStart":null,"liveEnd":null,"dur":28973,"titleDate":"2026-12-12","chapters":[[0,"시작"],[900,"롤체"],[13800,"피크"]]},
     {"id":"O5a1wi8efRc","ch":"UC2Ki6__sICXPyHPCyFxIgbw","m":"gangzi","title":"2026년 12월 10일 | 대회 중 나타난 특급 주령 ㅋㅋㅋ ( 발로란트 연말 파티 )","pub":1797843611000,"liveStart":null,"liveEnd":null,"dur":20446,"titleDate":"2026-12-10","chapters":[]},
@@ -4119,6 +4120,8 @@
   },
   "@lizereplay": {
    "videos": [
+    {"id":"MogyaEIyPVo","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"산타와 새벽에..💕 [ASMR]","pub":1798374610000,"liveStart":null,"liveEnd":null,"dur":6703,"titleDate":null,"chapters":[]},
+    {"id":"7TOPdBrfbZs","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"스텔 연말파티 썰풀이~!!✨ [저스트 채팅 | 2026.12.24]","pub":1798371018000,"liveStart":null,"liveEnd":null,"dur":12472,"titleDate":"2026-12-24","chapters":[[0,"본녀강림"],[4007,"연말 파티 썰풀이"]]},
     {"id":"VvPhDeHMNGI","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"아주르 프로밀리아 OST 커버곡 공개한 날!✨ [생명의 꽃 cover 공개 같이보기 + 마크 스텔 서버 + TFT | 2026.12.22]","pub":1798248614000,"liveStart":null,"liveEnd":null,"dur":26680,"titleDate":"2026-12-22","chapters":[[0,"인트로"],[329,"본녀 강림"],[1845,"생명의 꽃 cover 공개 같이보기"],[2593,"마크 스텔 서버"],[14980,"중간 저챗"],[15031,"TFT"],[26425,"후열 저챗"]]},
     {"id":"JoGwgIV_KGs","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"\"둘은 멘탈이 완전히 나가버렸습니다.\"💨 [크리스마스 콘서트 후기 + 마지막 엘리베이터 + 천천히 열어주세요 + TFT | 2026.12.21]","pub":1798007597000,"liveStart":null,"liveEnd":null,"dur":22833,"titleDate":"2026-12-21","chapters":[[0,"인트로"],[257,"본녀 강림"],[5944,"마지막 엘리베이터"],[6404,"천천히 열어주세요"],[7084,"중간 저챗"],[9328,"TFT"],[22132,"후열 저챗"]]},
     {"id":"I1c5erK4KOQ","ch":"UC5qsIJIixQI5k2FfkW1j1NQ","m":"lize","title":"아...아니..그..💀 [MECCHA HORROR + 갈틱폰 + 증강 칼바람 | 2026.12.17]","pub":1797730224000,"liveStart":null,"liveEnd":null,"dur":20757,"titleDate":"2026-12-17","chapters":[[0,"본녀 강림 w.타비 린 리코 토아 히요리"],[2139,"멧챠호라"],[10363,"중간 저챗"],[10851,"갈틱폰 w.타비 린 리코 토아 히요리"],[14177,"중간 저챗"],[15086,"증바람 w.린"],[17635,"후열 저챗"]]},
