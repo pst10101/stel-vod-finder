@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798326385426,
+ "updatedAt": 1798350181764,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -785,6 +785,7 @@
   "yuni": {
    "channelId": "45e71a76e949e16a34764deb962f9d9f",
    "videos": [
+    {"no":16874855,"title":"투표3","type":"REPLAY","cat":"talk","pub":1798330551026,"open":null,"dur":40285},
     {"no":16857726,"title":"크리스마스 단일만 같이 있으면 돼는줄 알아 ?","type":"REPLAY","cat":"talk","pub":1798232295654,"open":null,"dur":3717},
     {"no":16857147,"title":"크리스마스 단일만 같이 있으면 돼는줄 알아 ?","type":"REPLAY","cat":"레이튼 교수와 악마의 상자 HD","pub":1798228991360,"open":null,"dur":37023},
     {"no":16831964,"title":"방종디펜스당했어 ,,,","type":"REPLAY","cat":"talk","pub":1798125491265,"open":null,"dur":26804},
@@ -6364,7 +6365,7 @@
   "nana": {
    "channelId": "4d812b586ff63f8a2946e64fa860bbf5",
    "videos": [
-    {"no":16871876,"title":"눈싸움게임 합방 (w. 장마군, 이춘향, 이오몽, 왈도쿤, 뇨롱이) / 후열 더빙게임 / 후후열 갓필드 찍먹","type":"REPLAY","cat":"종합 게임","pub":1798308274190,"open":null,"dur":32081},
+    {"no":16871876,"title":"눈싸움게임 합방 (w. 장마군, 이춘향, 이오몽, 왈도쿤, 뇨롱이) / 후열 더빙게임 / 후후열 갓필드 찍먹","type":"REPLAY","cat":"종합 게임","pub":1798308274190,"open":null,"dur":32080},
     {"no":16851362,"title":"크리스마스 기념 타비선배 [뿡빵 오락실] !","type":"REPLAY","cat":"마인크래프트","pub":1798212252374,"open":null,"dur":22494},
     {"no":16834273,"title":"크리스마스 콘 다시보는 중!","type":"REPLAY","cat":"talk","pub":1798129947454,"open":null,"dur":18828},
     {"no":16795375,"title":"두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹","type":"REPLAY","cat":"실버 팰리스","pub":1797939875685,"open":null,"dur":20368},
@@ -7787,7 +7788,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
-    {"no":16874254,"title":"새벽......","type":"REPLAY","cat":"로블록스","pub":1798321404782,"open":null,"dur":31679},
+    {"no":16874254,"title":"새벽......","type":"REPLAY","cat":"로블록스","pub":1798321404782,"open":null,"dur":31678},
     {"no":16864822,"title":"토요리 하나요!","type":"REPLAY","cat":"talk","pub":1798321404085,"open":null,"dur":807},
     {"no":16857939,"title":"스텔라이브 그리기...메리요리크리스마스!!!🎄","type":"REPLAY","cat":"그림/아트","pub":1798234952643,"open":null,"dur":43014},
     {"no":16838619,"title":"메리크리스마스!!!!!","type":"REPLAY","cat":"리그 오브 레전드","pub":1798144176079,"open":null,"dur":31606},
