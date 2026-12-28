@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798439308866,
+ "updatedAt": 1798496818739,
  "channels": {
   "UC2Ki6__sICXPyHPCyFxIgbw": {
    "videos": [
@@ -2132,6 +2132,7 @@
   },
   "@Sakihanereplay": {
    "videos": [
+    {"id":"wbulAguSz2U","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"메이플 스토리, 테라리아 261227","pub":1798450842000,"liveStart":null,"liveEnd":null,"dur":25135,"titleDate":"2026-12-27","chapters":[[0,"시작"],[125,"등장"],[4760,"메이플 스토리 플레이"],[19540,"테라리아 플레이"]]},
     {"id":"QTCxFR2L6Xo","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"뿡빵오락실, 콘서트 같이보기 261225","pub":1798290005000,"liveStart":null,"liveEnd":null,"dur":25841,"titleDate":"2026-12-25","chapters":[[0,"시작"],[183,"등장"],[1470,"뿡빵오락실 준비"],[2190,"뿡빵오락실 시작"],[16250,"콘서트 같이보기"]]},
     {"id":"BOR1xTuMWaQ","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"저스트채팅, 메이플 스토리 261224","pub":1798282753000,"liveStart":null,"liveEnd":null,"dur":26943,"titleDate":"2026-12-24","chapters":[[0,"시작"],[173,"등장"],[10600,"메이플 스토리 플레이"]]},
     {"id":"m63Zbk3D9V4","ch":"UCJz5aRHEMTL10zLfMj5hVmg","m":"huya","title":"아주르 프로밀리아, 메이플 스토리 261222","pub":1798117231000,"liveStart":null,"liveEnd":null,"dur":30420,"titleDate":"2026-12-22","chapters":[[0,"시작"],[220,"등장"],[3540,"아주르 프로밀리아 플레이"],[18380,"메이플 스토리 플레이"]]},
@@ -3494,6 +3495,7 @@
   },
   "@mashiroreplay": {
    "videos": [
+    {"id":"3LD3nR1Tk6o","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 28 브롤스타즈 ! / 이터널리턴","pub":1798474692000,"liveStart":null,"liveEnd":null,"dur":17435,"titleDate":"2026-12-28","chapters":[]},
     {"id":"y8yxk5pPq1c","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 24 클스마스 이브","pub":1798271634000,"liveStart":null,"liveEnd":null,"dur":25803,"titleDate":"2026-12-24","chapters":[]},
     {"id":"4eGVtvR6Ysc","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 18 열차 괴물 걸러내기 게임","pub":1797929789000,"liveStart":null,"liveEnd":null,"dur":21481,"titleDate":"2026-12-18","chapters":[]},
     {"id":"j6V7TvPiQoM","ch":"UCW3wobzj-JJE_TNs7ysJPiQ","m":"mashiro","title":"2026 12 21 황무지 낚시겜 / 포켓몬 타입 검사","pub":1797929700000,"liveStart":null,"liveEnd":null,"dur":18076,"titleDate":"2026-12-21","chapters":[]},
@@ -4954,6 +4956,8 @@
   },
   "@tabireplay": {
    "videos": [
+    {"id":"FIU_ypmz5yQ","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.27] 방과후 스텔부 : 명조 영입회(w. 히나, 4기생 어비스)","pub":1798471695000,"liveStart":null,"liveEnd":null,"dur":21222,"titleDate":"2026-12-27","chapters":[[0,"Loading"],[237,"Just Chatting"],[9768,"방과후 스텔부 : 명조 영입회(w. 히나, 어비스)"],[21077,"방종"]]},
+    {"id":"EbQmvfpVlnk","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.26] 땁뿌릿의 메이플스토리 호영 배우기(w. 명훈)","pub":1798471580000,"liveStart":null,"liveEnd":null,"dur":30681,"titleDate":"2026-12-26","chapters":[[0,"Loading"],[271,"Just Chatting"],[6397,"메이플스토리"],[8180,"메이플스토리 호영 배우기(w. 명훈)"],[22752,"메이플스토리"],[30049,"방종"]]},
     {"id":"_iv7n8fPuQo","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.24] 스텔라이브 회식 후기 + 크리스마스 콘서트 같이보기","pub":1798259438000,"liveStart":null,"liveEnd":null,"dur":18356,"titleDate":"2026-12-24","chapters":[[0,"Loading"],[348,"Just Chatting"],[3708,"스텔라이브 회식썰"],[7250,"크리스마스 콘서트 같이보기"],[12179,"Just Chatting"],[15120,"스테리 서바이벌"]]},
     {"id":"VWaIqy2jaUY","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.22] 빅버지 어찌 그렇게 사셨나요 | 명조 4.0 신연방 5장 1막 「녹슨 뼈의 장송곡」","pub":1798025538000,"liveStart":null,"liveEnd":null,"dur":33197,"titleDate":"2026-12-22","chapters":[[0,"Loading"],[392,"Just Chatting"],[5225,"명조 : 워더링 웨이브"],[6773,"서막 「모래바람 너머 들려오는 소란」"],[8136,"제1막 「녹슨 뼈의 장송곡」"],[32816,"방종"]]},
     {"id":"Cumu422b0_Q","ch":"UCOAD3RLV7uC3uc39ok7NLyg","m":"tabi","title":"[2026.12.21] 콘서트 후기 저챗 + 땁뿌릿의 메이플스토리","pub":1798025405000,"liveStart":null,"liveEnd":null,"dur":27432,"titleDate":"2026-12-21","chapters":[[0,"Loading"],[412,"Just Chatting"],[6936,"메이플스토리"],[27320,"방종"]]},
@@ -7961,6 +7965,7 @@
   },
   "@rikoreplay": {
    "videos": [
+    {"id":"zJ6RTBKbwyU","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"우리 애가 드디어 메이플을 깨닫고 있어요! [메이플스토리] [2026.12.27]","pub":1798447883000,"liveStart":null,"liveEnd":null,"dur":27643,"titleDate":"2026-12-27","chapters":[[0,"용사 등장!"],[1930,"메이플스토리"],[27270,"토크"]]},
     {"id":"dfeWInf-TsM","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"크리스마스라서 조금 신났어요 [크리스마스 콘텐츠 / 뿡빵오락실 합방 (w.스텔라이브)] [2026.12.25]","pub":1798258397000,"liveStart":null,"liveEnd":null,"dur":21405,"titleDate":"2026-12-25","chapters":[[0,"용사 등장!"],[294,"크리스마스 콘텐츠 - 검은 산타의 집"],[4264,"카페탐방"],[5636,"뿡빵오락실 (w.스텔라이브)"],[19700,"토크"]]},
     {"id":"IWYJW1ErmGE","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"이브에 선물을 들고 등장한 리코 산타 [연말 파티 썰풀이/크리스마스 콘서트 같이보기/커버곡 공개/메이플스토리] [2026.12.24]","pub":1798238436000,"liveStart":null,"liveEnd":null,"dur":21358,"titleDate":"2026-12-24","chapters":[[0,"시작"],[251,"용사 등장!"],[2195,"커버곡 공개 (back number - 깜빡임)"],[3347,"연말 파티 썰풀이 & 콘서트 같이보기"],[16641,"메이플스토리"],[20747,"토크"]]},
     {"id":"lCO2i5OPl7U","ch":"UCVZcw2SMyL6h5CfKSCs42_A","m":"riko","title":"악질 피닉스 사랑단 [카페탐방 / 젠레스 존 제로] [2026.12.22]","pub":1798017663000,"liveStart":null,"liveEnd":null,"dur":31422,"titleDate":"2026-12-22","chapters":[[0,"용사 등장!"],[603,"카페 탐방"],[8054,"젠레스 존 제로"],[30519,"토크 & 스텔 마크서버"]]},
