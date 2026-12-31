@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798659035380,
+ "updatedAt": 1798697915685,
  "members": {
   "gangzi": {
    "channelId": "b5ed5db484d04faf4d150aedd362f34b",
@@ -1846,6 +1846,7 @@
   "hina": {
    "channelId": "b044e3a3b9259246bc92e863e7d3f3b8",
    "videos": [
+    {"no":16937158,"title":"안녕하세요","type":"REPLAY","cat":"talk","pub":1798675263474,"open":null,"dur":9054},
     {"no":16914541,"title":"춘스터콜 카스 합방!!!!!!!!! 구독권 쌀먹하기","type":"REPLAY","cat":"talk","pub":1798556429226,"open":null,"dur":17461},
     {"no":16885006,"title":"무사변 0일차, 4기생 명조 가르쳐 주기","type":"REPLAY","cat":"음악/노래","pub":1798384087094,"open":null,"dur":18310},
     {"no":16868717,"title":"나여!!!!!!!!!!!!!!!!!!!!","type":"REPLAY","cat":"talk","pub":1798299090041,"open":null,"dur":12827},
@@ -3489,7 +3490,7 @@
   "lize": {
    "channelId": "4325b1d5bbc321fad3042306646e2e50",
    "videos": [
-    {"no":16934857,"title":"알래스카 형님처럼 7일 생존챌린지 [더롱다크]","type":"REPLAY","cat":"talk","pub":1798654249320,"open":null,"dur":27230},
+    {"no":16934857,"title":"알래스카 형님처럼 7일 생존챌린지 [더롱다크]","type":"REPLAY","cat":"talk","pub":1798654249320,"open":null,"dur":27229},
     {"no":16897093,"title":"알래스카 생존1황처럼 혹한기 1주일 버텨보기 챌린지 [더롱다크]","type":"REPLAY","cat":"talk","pub":1798463502090,"open":null,"dur":9281},
     {"no":16870828,"title":"참고로 난 고수임","type":"REPLAY","cat":"talk","pub":1798304896895,"open":null,"dur":25100},
     {"no":16853426,"title":"크리스마스 합빵 뭔가를 함","type":"REPLAY","cat":"talk","pub":1798216665861,"open":null,"dur":25050},
@@ -7702,7 +7703,7 @@
   "toa": {
    "channelId": "2299fad4bebb504b0978e1ec08b2f7d3",
    "videos": [
-    {"no":16933505,"title":"개나비 해볼께용 ㅎ.ㅎ","type":"REPLAY","cat":"마이 리틀 퍼피","pub":1798649667358,"open":null,"dur":24665},
+    {"no":16933505,"title":"개나비 해볼께용 ㅎ.ㅎ","type":"REPLAY","cat":"마이 리틀 퍼피","pub":1798649667358,"open":null,"dur":24664},
     {"no":16900402,"title":"고독 방송 해보께욧 !!!!","type":"REPLAY","cat":"고독방송","pub":1798471927733,"open":null,"dur":28755},
     {"no":16887877,"title":"명조 이상형 월드컵 + [광고] 명조 + 후열 증바람 w.어비스","type":"REPLAY","cat":"리그 오브 레전드","pub":1798391604257,"open":null,"dur":27561},
     {"no":16866610,"title":"포탈 해볼께용 ㅎ.ㅎ","type":"REPLAY","cat":"포탈","pub":1798293462399,"open":null,"dur":17846},
@@ -7824,7 +7825,7 @@
   "hiyori": {
    "channelId": "49d2c3cf8f0b2843d934ec15e82bb54c",
    "videos": [
-    {"no":16933919,"title":"이곳은오랜만입니다만........ (짧)","type":"REPLAY","cat":"리그 오브 레전드","pub":1798651195202,"open":null,"dur":18596},
+    {"no":16933919,"title":"이곳은오랜만입니다만........ (짧)","type":"REPLAY","cat":"리그 오브 레전드","pub":1798651195202,"open":null,"dur":18595},
     {"no":16919945,"title":"가나요히요리","type":"REPLAY","cat":"리그 오브 레전드","pub":1798574776467,"open":null,"dur":28238},
     {"no":16889946,"title":"고독한히요리","type":"REPLAY","cat":"그림/아트","pub":1798405958740,"open":null,"dur":34655},
     {"no":16874254,"title":"새벽......","type":"REPLAY","cat":"로블록스","pub":1798321404782,"open":null,"dur":31678},
